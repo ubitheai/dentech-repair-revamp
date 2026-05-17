@@ -101,7 +101,7 @@ export default function Home() {
                   asChild
                   size="lg"
                   variant="outline"
-                  className="border-white/30 text-white hover:bg-white/10 text-base px-8"
+                  className="bg-transparent border-white/40 text-white hover:bg-white/15 text-base px-8"
                 >
                   <a href="tel:303-549-8538">
                     <Phone className="mr-2 h-5 w-5" />
@@ -272,7 +272,7 @@ export default function Home() {
               asChild
               size="lg"
               variant="outline"
-              className="border-white/30 text-white hover:bg-white/10 text-base px-10"
+              className="bg-transparent border-white/40 text-white hover:bg-white/15 text-base px-10"
             >
               <Link to="/contact">Send a Message</Link>
             </Button>
