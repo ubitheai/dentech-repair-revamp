@@ -146,7 +146,7 @@ export default function Home() {
       </section>
 
       {/* Services Overview */}
-      <section className="py-20 lg:py-28 light-section" id="services">
+      <section className="py-20 lg:py-28 light-section scroll-mt-24" id="services">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <Badge className="mb-4 bg-brand-100 text-brand-700 border-brand-200">
@@ -194,7 +194,7 @@ export default function Home() {
       </section>
 
       {/* About Preview */}
-      <section className="py-20 lg:py-28 bg-white" id="about">
+      <section className="py-20 lg:py-28 bg-white scroll-mt-24" id="about">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>

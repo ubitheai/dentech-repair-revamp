@@ -1,12 +1,13 @@
-import { useState, useEffect } from "react"
+import { useState, useEffect, useCallback } from "react"
 import { Link, useLocation } from "react-router-dom"
 import { Menu, X, Phone } from "lucide-react"
 import { cn } from "../../lib/utils"
+import { scrollToSection } from "../../hooks/useScrollTo"
 
 const navLinks = [
   { to: "/", label: "Home" },
-  { to: "/about", label: "About" },
-  { to: "/services", label: "Services" },
+  { to: "/services", label: "Services", sectionId: "services" },
+  { to: "/about", label: "About", sectionId: "about" },
   { to: "/contact", label: "Contact" },
 ]
 
@@ -14,6 +15,7 @@ export default function Header() {
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
   const location = useLocation()
+  const isHome = location.pathname === "/"
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20)
@@ -24,6 +26,18 @@ export default function Header() {
   useEffect(() => {
     setMobileOpen(false)
   }, [location])
+
+  const handleNavClick = useCallback(
+    (e: React.MouseEvent, to: string, sectionId?: string) => {
+      // On the Home page, scroll to the section instead of navigating
+      if (isHome && sectionId) {
+        e.preventDefault()
+        setMobileOpen(false)
+        scrollToSection(sectionId)
+      }
+    },
+    [isHome]
+  )
 
   return (
     <header
@@ -37,7 +51,7 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 group">
+          <Link to="/" className="flex items-center gap-3 group" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
             <div className="relative">
               <img
                 src="/dentech-logo.png"
@@ -71,6 +85,7 @@ export default function Header() {
               <Link
                 key={link.to}
                 to={link.to}
+                onClick={(e) => handleNavClick(e, link.to, link.sectionId)}
                 className={cn(
                   "px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200",
                   location.pathname === link.to
@@ -125,6 +140,7 @@ export default function Header() {
             <Link
               key={link.to}
               to={link.to}
+              onClick={(e) => handleNavClick(e, link.to, link.sectionId)}
               className={cn(
                 "block px-4 py-3 rounded-lg text-sm font-medium transition-colors",
                 location.pathname === link.to
