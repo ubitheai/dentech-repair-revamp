@@ -70,7 +70,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQ0MCIgaGVpZ2h0PSI4MDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTAgNjAwbDIwMC01MCAyMDAtMTUwIDIwMCAxMDAgMjAwLTIwMCAyMDAgMTUwIDIwMC0xMDAgMjAwIDUwIDIwMC0yMDB2MjUwSDB6IiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMDYpIi8+PHBhdGggZD0iTTAgNzAwbDIwMC0zMCAyMDAtMTAwIDIwMCA4MCAyMDAtMTUwIDIwMCAxMDAgMjAwLTUwIDIwMCA2MHY5MEgweiIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjAzKSIvPjwvc3ZnPg==')] bg-cover bg-center opacity-50" />
         <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent" />
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20 lg:pt-40 lg:pb-32">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-12 lg:pt-32 lg:pb-16">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <Badge className="mb-4 bg-white/20 text-white border-white/30 hover:bg-white/30 backdrop-blur-sm">
@@ -131,7 +131,7 @@ export default function Home() {
       </section>
 
       {/* Stats Section */}
-      <section className="py-12 bg-white border-b">
+      <section className="py-10 bg-white border-b">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {stats.map((stat) => (
@@ -146,7 +146,7 @@ export default function Home() {
       </section>
 
       {/* Services Overview */}
-      <section className="py-20 lg:py-28 light-section scroll-mt-24" id="services">
+      <section className="py-16 lg:py-20 light-section scroll-mt-24" id="services">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <Badge className="mb-4 bg-brand-100 text-brand-700 border-brand-200">
@@ -194,7 +194,7 @@ export default function Home() {
       </section>
 
       {/* About Preview */}
-      <section className="py-20 lg:py-28 bg-white scroll-mt-24" id="about">
+      <section className="py-16 lg:py-20 bg-white scroll-mt-24" id="about">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
@@ -247,7 +247,7 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 lg:py-28 bg-mountain-gradient relative overflow-hidden">
+      <section className="py-16 lg:py-20 bg-mountain-gradient relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQ0MCIgaGVpZ2h0PSI0MDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTAgMzAwbDIwMC01MCAyMDAtMTAwIDIwMCA4MCAyMDAtMTUwIDIwMCAxMDAgMjAwLTUwIDIwMCA2MHY5MEgweiIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjA1KSIvPjwvc3ZnPg==')] bg-cover bg-center opacity-30" />
         <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
