@@ -28,7 +28,7 @@ export default function Header() {
   }, [location])
 
   const handleNavClick = useCallback(
-    (e: React.MouseEvent, to: string, sectionId?: string) => {
+    (e: React.MouseEvent, _to: string, sectionId?: string) => {
       // On the Home page, scroll to the section instead of navigating
       if (isHome && sectionId) {
         e.preventDefault()
