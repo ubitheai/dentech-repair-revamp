@@ -139,9 +139,15 @@ export default function Services() {
         description="Comprehensive computer repair, IT support, network setup, and data recovery services in Denver. Call 303-549-8538."
       />
 
-      {/* Hero */}
+      {/* Hero with image */}
       <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-mountain-gradient overflow-hidden">
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQ0MCIgaGVpZ2h0PSI0MDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTAgMjAwbDIwMC01MCAyMDAtODAgMjAwIDYwIDIwMC0xMjAgMjAwIDkwIDIwMC00MHYyOTBIMHoiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')] bg-cover bg-center opacity-30" />
+        <div className="absolute inset-0">
+          <img
+            src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=1600&q=80"
+            alt=""
+            className="w-full h-full object-cover opacity-15"
+          />
+        </div>
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <Badge className="mb-4 bg-white/20 text-white border-white/30 hover:bg-white/30 backdrop-blur-sm">
             Our Services
@@ -256,7 +262,13 @@ export default function Services() {
 
       {/* CTA */}
       <section className="py-20 lg:py-28 bg-mountain-gradient relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQ0MCIgaGVpZ2h0PSIzMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTAgMjAwbDIwMC01MCAyMDAtODAgMjAwIDYwIDIwMC0xMjAgMjAwIDkwIDIwMC00MHYyMDBIMHoiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')] bg-cover bg-center opacity-30" />
+        <div className="absolute inset-0">
+          <img
+            src="https://images.unsplash.com/photo-1553356084-58ef4a67b2a7?w=1600&q=80"
+            alt=""
+            className="w-full h-full object-cover opacity-10"
+          />
+        </div>
         <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
             Not Sure What You Need?

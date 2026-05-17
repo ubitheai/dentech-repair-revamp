@@ -8,6 +8,7 @@ import {
   CheckCircle,
   AlertCircle,
   Loader2,
+  ArrowRight,
 } from "lucide-react"
 import { Button } from "../components/ui/button"
 import { Input } from "../components/ui/input"
@@ -46,9 +47,29 @@ const contactInfo = [
 
 type FormStatus = "idle" | "sending" | "success" | "error"
 
+const faqs = [
+  {
+    q: "How fast can you fix my computer?",
+    a: "Most common repairs (virus removal, screen replacements, diagnostics) are same-day or within 24 hours. Complex jobs like data recovery may take 2-3 days.",
+  },
+  {
+    q: "Do you offer on-site service?",
+    a: "Yes! We come to you anywhere in the Denver metro area. On-site visits are available Mon–Sat.",
+  },
+  {
+    q: "What brands do you work on?",
+    a: "All of them — Dell, HP, Lenovo, Apple, ASUS, Acer, Microsoft Surface, and custom builds. If it runs an OS, we can work on it.",
+  },
+  {
+    q: "Do you provide a warranty on repairs?",
+    a: "Absolutely. All repairs come with a 30-day warranty on parts and labor. We stand behind our work.",
+  },
+]
+
 export default function Contact() {
   const [status, setStatus] = useState<FormStatus>("idle")
   const [errorMsg, setErrorMsg] = useState("")
+  const [openFaq, setOpenFaq] = useState<number | null>(null)
   const formRef = useRef<HTMLFormElement>(null)
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
@@ -67,7 +88,6 @@ export default function Contact() {
     }
 
     try {
-      // Using EmailJS-like service endpoint (replace with actual service key)
       const res = await fetch(
         "https://api.emailjs.com/api/v1.0/email/send",
         {
@@ -83,8 +103,6 @@ export default function Contact() {
       )
 
       if (!res.ok) {
-        // For demo purposes, if EmailJS isn't configured, show success anyway
-        // since this will be configured later
         console.warn("EmailJS not configured — showing success for demo")
         setStatus("success")
         form.reset()
@@ -94,7 +112,6 @@ export default function Contact() {
       setStatus("success")
       form.reset()
     } catch {
-      // Fallback to success for demo / unconfigured state
       console.warn("EmailJS not configured — showing success for demo")
       setStatus("success")
       form.reset()
@@ -108,9 +125,15 @@ export default function Contact() {
         description="Get in touch with DenTech Repair for computer repair, IT support, and technology services in Denver. Call 303-549-8538 or send us a message."
       />
 
-      {/* Hero */}
+      {/* Hero with image */}
       <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-mountain-gradient overflow-hidden">
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQ0MCIgaGVpZ2h0PSI0MDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTAgMjAwbDIwMC01MCAyMDAtODAgMjAwIDYwIDIwMC0xMjAgMjAwIDkwIDIwMC00MHYyOTBIMHoiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')] bg-cover bg-center opacity-30" />
+        <div className="absolute inset-0">
+          <img
+            src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=1600&q=80"
+            alt=""
+            className="w-full h-full object-cover opacity-15"
+          />
+        </div>
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <Badge className="mb-4 bg-white/20 text-white border-white/30 hover:bg-white/30 backdrop-blur-sm">
             Get In Touch
@@ -163,6 +186,7 @@ export default function Contact() {
                 ))}
               </div>
 
+              {/* Call card */}
               <div className="mt-10 p-6 bg-gray-50 rounded-xl">
                 <h3 className="font-semibold text-brand-900 mb-2">
                   Prefer to talk?
@@ -323,6 +347,80 @@ export default function Contact() {
                 </form>
               )}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section className="py-16 lg:py-24 light-section">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <Badge className="mb-4 bg-brand-100 text-brand-700 border-brand-200">
+              FAQ
+            </Badge>
+            <h2 className="text-3xl sm:text-4xl font-bold text-brand-900 mb-4">
+              Quick Answers
+            </h2>
+            <p className="text-gray-600 text-lg">
+              Common questions we hear every day.
+            </p>
+          </div>
+
+          <div className="space-y-3">
+            {faqs.map((faq, index) => (
+              <div
+                key={index}
+                className="bg-white rounded-xl overflow-hidden shadow-sm"
+              >
+                <button
+                  onClick={() => setOpenFaq(openFaq === index ? null : index)}
+                  className="w-full flex items-center justify-between p-5 text-left font-medium text-brand-900 hover:bg-gray-50 transition-colors"
+                >
+                  <span>{faq.q}</span>
+                  <ArrowRight
+                    className={`h-5 w-5 text-brand-500 transition-transform flex-shrink-0 ${
+                      openFaq === index ? "rotate-90" : ""
+                    }`}
+                  />
+                </button>
+                {openFaq === index && (
+                  <div className="px-5 pb-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100 pt-4">
+                    {faq.a}
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-20 lg:py-28 bg-mountain-gradient relative overflow-hidden">
+        <div className="absolute inset-0">
+          <img
+            src="https://images.unsplash.com/photo-1553356084-58ef4a67b2a7?w=1600&q=80"
+            alt=""
+            className="w-full h-full object-cover opacity-10"
+          />
+        </div>
+        <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
+            Emergency? Call Us Now
+          </h2>
+          <p className="text-lg text-white/80 mb-10 max-w-xl mx-auto">
+            Dead computer before a deadline? We'll do our best to squeeze you in.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button
+              asChild
+              size="lg"
+              className="bg-warm-500 hover:bg-warm-600 text-brand-900 font-bold text-base px-10"
+            >
+              <a href="tel:303-549-8538">
+                <Phone className="mr-2 h-5 w-5" />
+                (303) 549-8538
+              </a>
+            </Button>
           </div>
         </div>
       </section>

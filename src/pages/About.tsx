@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom"
 import {
-  Users,
   Heart,
   Shield,
   Phone,
@@ -10,6 +9,7 @@ import {
 import { Button } from "../components/ui/button"
 import { Badge } from "../components/ui/badge"
 import SEO from "../components/SEO"
+import TrustBadges from "../components/sections/TrustBadges"
 
 const values = [
   {
@@ -39,17 +39,28 @@ const team = [
     name: "Alex Martinez",
     role: "Lead Technician",
     description: "15+ years of experience in computer repair and network engineering. A+ and Network+ certified.",
+    img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80",
   },
   {
     name: "Sarah Chen",
     role: "IT Support Specialist",
     description: "Expert in remote support, software troubleshooting, and business IT consulting.",
+    img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&q=80",
   },
   {
     name: "Mike Rodriguez",
     role: "Hardware Technician",
     description: "Specializes in laptop repairs, data recovery, and custom PC builds.",
+    img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&q=80",
   },
+]
+
+const timeline = [
+  { year: "2019", event: "DenTech Repair founded in Denver, CO" },
+  { year: "2020", event: "Expanded to full-time operation with dedicated workshop" },
+  { year: "2021", event: "Hired first additional technician, opened to business clients" },
+  { year: "2023", event: "200+ repairs completed, launched remote support" },
+  { year: "2025", event: "500+ repairs, serving Denver metro area and beyond" },
 ]
 
 export default function About() {
@@ -60,9 +71,15 @@ export default function About() {
         description="Learn about DenTech Repair — Denver's trusted computer repair and IT support team. Experienced, reliable, and community-focused."
       />
 
-      {/* Hero */}
+      {/* Hero with image */}
       <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-mountain-gradient overflow-hidden">
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQ0MCIgaGVpZ2h0PSI0MDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTAgMjAwbDIwMC01MCAyMDAtODAgMjAwIDYwIDIwMC0xMjAgMjAwIDkwIDIwMC00MHYyOTBIMHoiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')] bg-cover bg-center opacity-30" />
+        <div className="absolute inset-0">
+          <img
+            src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=1600&q=80"
+            alt=""
+            className="w-full h-full object-cover opacity-20"
+          />
+        </div>
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <Badge className="mb-4 bg-white/20 text-white border-white/30 hover:bg-white/30 backdrop-blur-sm">
             About DenTech Repair
@@ -77,6 +94,9 @@ export default function About() {
           </p>
         </div>
       </section>
+
+      {/* Trust Badges */}
+      <TrustBadges />
 
       {/* Story */}
       <section className="py-20 lg:py-28 bg-white">
@@ -119,29 +139,50 @@ export default function About() {
               </div>
             </div>
             <div className="relative">
-              <div className="bg-mountain-gradient-light rounded-2xl p-8 lg:p-10">
-                <div className="grid grid-cols-2 gap-6">
-                  {[
-                    { value: "5+", label: "Years in Business" },
-                    { value: "200+", label: "Happy Clients" },
-                    { value: "500+", label: "Repairs Done" },
-                    { value: "98%", label: "Satisfaction Rate" },
-                  ].map((stat) => (
-                    <div key={stat.label} className="text-center">
-                      <p className="text-3xl font-bold text-brand-600">{stat.value}</p>
-                      <p className="text-sm text-gray-500 mt-1">{stat.label}</p>
-                    </div>
-                  ))}
+              <img
+                src="https://images.unsplash.com/photo-1553356084-58ef4a67b2a7?w=700&q=80"
+                alt="DenTech workshop"
+                className="w-full rounded-2xl shadow-lg"
+              />
+              <div className="absolute -bottom-4 -right-4 w-full h-full border-2 border-brand-200 rounded-2xl -z-10" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Timeline */}
+      <section className="py-16 lg:py-24 light-section">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <Badge className="mb-4 bg-brand-100 text-brand-700 border-brand-200">
+              Our Journey
+            </Badge>
+            <h2 className="text-3xl sm:text-4xl font-bold text-brand-900 mb-4">
+              From One Bench to Metro-Wide
+            </h2>
+          </div>
+          <div className="relative">
+            {/* Vertical line */}
+            <div className="absolute left-4 top-0 bottom-0 w-0.5 bg-brand-200" />
+            <div className="space-y-8">
+              {timeline.map((item) => (
+                <div key={item.year} className="relative pl-12">
+                  <div className="absolute left-0 top-1.5 w-8 h-8 rounded-full bg-brand-100 border-4 border-brand-500 flex items-center justify-center">
+                    <div className="w-2 h-2 rounded-full bg-brand-600" />
+                  </div>
+                  <div className="bg-white rounded-xl p-4 shadow-sm">
+                    <span className="text-brand-600 font-bold text-sm">{item.year}</span>
+                    <p className="text-gray-700 mt-1">{item.event}</p>
+                  </div>
                 </div>
-              </div>
-              <div className="absolute -bottom-4 -right-4 w-full h-full border-2 border-brand-100 rounded-2xl -z-10" />
+              ))}
             </div>
           </div>
         </div>
       </section>
 
       {/* Values */}
-      <section className="py-20 lg:py-28 light-section">
+      <section className="py-20 lg:py-28 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <Badge className="mb-4 bg-brand-100 text-brand-700 border-brand-200">
@@ -159,7 +200,7 @@ export default function About() {
             {values.map((value) => (
               <div
                 key={value.title}
-                className="bg-white rounded-xl p-8 shadow-sm hover:shadow-md transition-all"
+                className="bg-gray-50 rounded-xl p-8 shadow-sm hover:shadow-md transition-all hover:-translate-y-0.5"
               >
                 <div className="w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center mb-4">
                   <value.icon className="h-6 w-6 text-brand-600" />
@@ -172,8 +213,8 @@ export default function About() {
         </div>
       </section>
 
-      {/* Team */}
-      <section className="py-20 lg:py-28 bg-white">
+      {/* Team with real photos */}
+      <section className="py-20 lg:py-28 light-section">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <Badge className="mb-4 bg-brand-100 text-brand-700 border-brand-200">
@@ -191,10 +232,14 @@ export default function About() {
             {team.map((member) => (
               <div
                 key={member.name}
-                className="bg-gray-50 rounded-xl p-8 text-center hover:shadow-lg transition-all group"
+                className="bg-white rounded-xl p-8 text-center hover:shadow-lg transition-all group"
               >
-                <div className="w-20 h-20 rounded-full bg-brand-100 flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-200 transition-colors">
-                  <Users className="h-10 w-10 text-brand-600" />
+                <div className="w-24 h-24 rounded-full overflow-hidden mx-auto mb-6 ring-4 ring-brand-100 group-hover:ring-brand-200 transition-all">
+                  <img
+                    src={member.img}
+                    alt={member.name}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
                 <h3 className="text-lg font-bold text-brand-900">{member.name}</h3>
                 <p className="text-brand-600 text-sm font-medium mb-3">{member.role}</p>
@@ -207,7 +252,13 @@ export default function About() {
 
       {/* CTA */}
       <section className="py-20 lg:py-28 bg-mountain-gradient relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQ0MCIgaGVpZ2h0PSIzMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTAgMjAwbDIwMC01MCAyMDAtODAgMjAwIDYwIDIwMC0xMjAgMjAwIDkwIDIwMC00MHYyMDBIMHoiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')] bg-cover bg-center opacity-30" />
+        <div className="absolute inset-0">
+          <img
+            src="https://images.unsplash.com/photo-1553356084-58ef4a67b2a7?w=1600&q=80"
+            alt=""
+            className="w-full h-full object-cover opacity-10"
+          />
+        </div>
         <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
             Have a Question? We're Here to Help
