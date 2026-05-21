@@ -1,0 +1,301 @@
+{
+  "createdAtUtc": "2026-05-11T23:12:00Z",
+  "card": "https://trello.com/c/aoCIrvfh",
+  "scope": "Moved only untracked, clear report/audit/research/status-style artifacts into docs/reports/MM-DD-YYYY. Did not move git-tracked files, active runtime files, scripts, projects, node_modules, images, or ambiguous documents requiring shared-drive folder mapping. Follow-up moved the cleanup manifest itself under docs/reports and recycled one stale .pid artifact.",
+  "moves": [
+    {
+      "from": "calendar_alt_research_comment_20260508.txt",
+      "to": "docs/reports/05-08-2026/calendar_alt_research_comment_20260508.txt"
+    },
+    {
+      "from": "calendar_alternatives_cost_analysis_2026-05-08.md",
+      "to": "docs/reports/05-08-2026/calendar_alternatives_cost_analysis_2026-05-08.md"
+    },
+    {
+      "from": "calendar_api_cost_analysis_2026-05-08.md",
+      "to": "docs/reports/05-08-2026/calendar_api_cost_analysis_2026-05-08.md"
+    },
+    {
+      "from": "calendar_issues_investigation_2026-05-06.md",
+      "to": "docs/reports/05-06-2026/calendar_issues_investigation_2026-05-06.md"
+    },
+    {
+      "from": "calendar_priority_audit_2026-05-06.md",
+      "to": "docs/reports/05-06-2026/calendar_priority_audit_2026-05-06.md"
+    },
+    {
+      "from": "calendar_service_alternatives_research_2026-05-08.md",
+      "to": "docs/reports/05-08-2026/calendar_service_alternatives_research_2026-05-08.md"
+    },
+    {
+      "from": "calendar_trello_reconciliation_2026-05-05.md",
+      "to": "docs/reports/05-05-2026/calendar_trello_reconciliation_2026-05-05.md"
+    },
+    {
+      "from": "digitalocean_backup_findings.md",
+      "to": "docs/reports/05-11-2026/digitalocean_backup_findings.md"
+    },
+    {
+      "from": "easy_calendar_api_shortlist_2026-05-08.md",
+      "to": "docs/reports/05-08-2026/easy_calendar_api_shortlist_2026-05-08.md"
+    },
+    {
+      "from": "gatlinburg_cabin_shortlist_2026-07-23.md",
+      "to": "docs/reports/07-23-2026/gatlinburg_cabin_shortlist_2026-07-23.md"
+    },
+    {
+      "from": "gmail_account_alternatives_research_2026-05-07.md",
+      "to": "docs/reports/05-07-2026/gmail_account_alternatives_research_2026-05-07.md"
+    },
+    {
+      "from": "google_calendar_access_brittleness_rca_2026-05-07.md",
+      "to": "docs/reports/05-07-2026/google_calendar_access_brittleness_rca_2026-05-07.md"
+    },
+    {
+      "from": "google_calendar_oauth_disabled_client_rca_2026-05-07.md",
+      "to": "docs/reports/05-07-2026/google_calendar_oauth_disabled_client_rca_2026-05-07.md"
+    },
+    {
+      "from": "google_oauth_invalid_grant_research_2026-05-06.md",
+      "to": "docs/reports/05-06-2026/google_oauth_invalid_grant_research_2026-05-06.md"
+    },
+    {
+      "from": "google_photos_backup_research_2026-05-07.md",
+      "to": "docs/reports/05-07-2026/google_photos_backup_research_2026-05-07.md"
+    },
+    {
+      "from": "google_restore_followup_2026-05-08.md",
+      "to": "docs/reports/05-08-2026/google_restore_followup_2026-05-08.md"
+    },
+    {
+      "from": "hours_worked_sheet_migration_2026-05-06.json",
+      "to": "docs/reports/05-06-2026/hours_worked_sheet_migration_2026-05-06.json"
+    },
+    {
+      "from": "hours_worked_summary.md",
+      "to": "docs/reports/05-11-2026/hours_worked_summary.md"
+    },
+    {
+      "from": "jira_pivot_feasibility_2026-05-10.md",
+      "to": "docs/reports/05-10-2026/jira_pivot_feasibility_2026-05-10.md"
+    },
+    {
+      "from": "job_application_status.md",
+      "to": "docs/reports/05-11-2026/job_application_status.md"
+    },
+    {
+      "from": "job_search_shortlist.md",
+      "to": "docs/reports/05-11-2026/job_search_shortlist.md"
+    },
+    {
+      "from": "knoxville_cabin_shortlist_2026-07-23.md",
+      "to": "docs/reports/07-23-2026/knoxville_cabin_shortlist_2026-07-23.md"
+    },
+    {
+      "from": "marcos_parent_comment_rca_2026-05-08.md",
+      "to": "docs/reports/05-08-2026/marcos_parent_comment_rca_2026-05-08.md"
+    },
+    {
+      "from": "marcos_playwright_reddit_report_prompt_2026-05-08.md",
+      "to": "docs/reports/05-08-2026/marcos_playwright_reddit_report_prompt_2026-05-08.md"
+    },
+    {
+      "from": "marcos_playwright_reddit_report_spawn_2026-05-08.json",
+      "to": "docs/reports/05-08-2026/marcos_playwright_reddit_report_spawn_2026-05-08.json"
+    },
+    {
+      "from": "may6_calendar_conflict_fix_2026-05-06.md",
+      "to": "docs/reports/05-06-2026/may6_calendar_conflict_fix_2026-05-06.md"
+    },
+    {
+      "from": "morning_todo_status.md",
+      "to": "docs/reports/05-11-2026/morning_todo_status.md"
+    },
+    {
+      "from": "openclaw_cron_jobs_living_summary.drive.json",
+      "to": "docs/reports/05-11-2026/openclaw_cron_jobs_living_summary.drive.json"
+    },
+    {
+      "from": "openclaw_cron_jobs_living_summary.md",
+      "to": "docs/reports/05-11-2026/openclaw_cron_jobs_living_summary.md"
+    },
+    {
+      "from": "playwright_capability_report.md",
+      "to": "docs/reports/05-11-2026/playwright_capability_report.md"
+    },
+    {
+      "from": "plex_media_manager_investigation.md",
+      "to": "docs/reports/05-11-2026/plex_media_manager_investigation.md"
+    },
+    {
+      "from": "plex_orchestrator_investigation.md",
+      "to": "docs/reports/05-11-2026/plex_orchestrator_investigation.md"
+    },
+    {
+      "from": "radicale_calendar_investigation_2026-05-08.md",
+      "to": "docs/reports/05-08-2026/radicale_calendar_investigation_2026-05-08.md"
+    },
+    {
+      "from": "radicale_poc_status_2026-05-08.md",
+      "to": "docs/reports/05-08-2026/radicale_poc_status_2026-05-08.md"
+    },
+    {
+      "from": "radicale_public_https_cal_sonofwolf_status_2026-05-08.md",
+      "to": "docs/reports/05-08-2026/radicale_public_https_cal_sonofwolf_status_2026-05-08.md"
+    },
+    {
+      "from": "radicale_public_https_status_2026-05-08.md",
+      "to": "docs/reports/05-08-2026/radicale_public_https_status_2026-05-08.md"
+    },
+    {
+      "from": "repo_maintenance_best_practices_audit_2026-05-06.md",
+      "to": "docs/reports/05-06-2026/repo_maintenance_best_practices_audit_2026-05-06.md"
+    },
+    {
+      "from": "repo_maintenance_implementation_progress_2026-05-06.md",
+      "to": "docs/reports/05-06-2026/repo_maintenance_implementation_progress_2026-05-06.md"
+    },
+    {
+      "from": "repo_maintenance_inventory_initial_2026-05-06.md",
+      "to": "docs/reports/05-06-2026/repo_maintenance_inventory_initial_2026-05-06.md"
+    },
+    {
+      "from": "repo_maintenance_security_audit_2026-05-06.md",
+      "to": "docs/reports/05-06-2026/repo_maintenance_security_audit_2026-05-06.md"
+    },
+    {
+      "from": "restart_authorization_audit_2026-05-06.md",
+      "to": "docs/reports/05-06-2026/restart_authorization_audit_2026-05-06.md"
+    },
+    {
+      "from": "setup_status_ubi_tools.md",
+      "to": "docs/reports/05-11-2026/setup_status_ubi_tools.md"
+    },
+    {
+      "from": "teamup_calendar_evaluation_2026-05-08.md",
+      "to": "docs/reports/05-08-2026/teamup_calendar_evaluation_2026-05-08.md"
+    },
+    {
+      "from": "trello_completion_audit_2026-05-06.json",
+      "to": "docs/reports/05-06-2026/trello_completion_audit_2026-05-06.json"
+    },
+    {
+      "from": "trello_drive_doc_audit_2026-05-06.md",
+      "to": "docs/reports/05-06-2026/trello_drive_doc_audit_2026-05-06.md"
+    },
+    {
+      "from": "trello_field_display_alternatives_2026-05-10.md",
+      "to": "docs/reports/05-10-2026/trello_field_display_alternatives_2026-05-10.md"
+    },
+    {
+      "from": "ubi_backup_runbook_restore_checklist_2026-05-07.md",
+      "to": "docs/reports/05-07-2026/ubi_backup_runbook_restore_checklist_2026-05-07.md"
+    },
+    {
+      "from": "ubi_backup_scope_inventory_2026-05-07.md",
+      "to": "docs/reports/05-07-2026/ubi_backup_scope_inventory_2026-05-07.md"
+    },
+    {
+      "from": "workspace_rewrite_audit_2026-05-11.md",
+      "to": "docs/reports/05-11-2026/workspace_rewrite_audit_2026-05-11.md"
+    },
+    {
+      "from": "reports/trello_bridge_scripts_inventory_2026-05-11.drive.json",
+      "to": "docs/reports/05-11-2026/trello_bridge_scripts_inventory_2026-05-11.drive.json"
+    },
+    {
+      "from": "reports/trello_bridge_scripts_inventory_2026-05-11.md",
+      "to": "docs/reports/05-11-2026/trello_bridge_scripts_inventory_2026-05-11.md"
+    },
+    {
+      "from": "reports/trello_bridge_scripts_inventory_2026-05-11.share.json",
+      "to": "docs/reports/05-11-2026/trello_bridge_scripts_inventory_2026-05-11.share.json"
+    },
+    {
+      "from": "workspace_root_cleanup_manifest_2026-05-11.md",
+      "to": "docs/reports/05-11-2026/workspace_root_cleanup_manifest_2026-05-11.md"
+    }
+  ],
+  "skipped": [
+    {
+      "path": ".gitkeep",
+      "reason": "operational/root exception"
+    },
+    {
+      "path": "AGENTS.md",
+      "reason": "git tracked"
+    },
+    {
+      "path": "DREAMS.md",
+      "reason": "operational/root exception"
+    },
+    {
+      "path": "HEARTBEAT.md",
+      "reason": "git tracked"
+    },
+    {
+      "path": "HELLO.md",
+      "reason": "operational/root exception"
+    },
+    {
+      "path": "IDENTITY.md",
+      "reason": "git tracked"
+    },
+    {
+      "path": "MEMORY.md",
+      "reason": "git tracked"
+    },
+    {
+      "path": "SOUL.md",
+      "reason": "git tracked"
+    },
+    {
+      "path": "TRELLO_SOURCE_OF_TRUTH.md",
+      "reason": "operational/root exception"
+    },
+    {
+      "path": "USER.md",
+      "reason": "git tracked"
+    },
+    {
+      "path": "openclaw_helper_registry.drive.json",
+      "reason": "operational/root exception"
+    },
+    {
+      "path": "openclaw_helper_registry.md",
+      "reason": "operational/root exception"
+    },
+    {
+      "path": "package-lock.json",
+      "reason": "operational/root exception"
+    },
+    {
+      "path": "package.json",
+      "reason": "operational/root exception"
+    },
+    {
+      "path": "repo_maintenance_research_reports.folder.json",
+      "reason": "operational/root exception"
+    },
+    {
+      "path": "trello_due_check_state.json",
+      "reason": "operational/root exception"
+    },
+    {
+      "path": "trello_migration_manifest.json",
+      "reason": "operational/root exception"
+    },
+    {
+      "path": "trello_migration_verification.json",
+      "reason": "operational/root exception"
+    }
+  ],
+  "updatedAtUtc": "2026-05-11T23:20:00Z",
+  "recycled": [
+    {
+      "from": "marcos_playwright_reddit_report_spawn_2026-05-08.pid",
+      "to": "scripts/recycle-bin/marcos_playwright_reddit_report_spawn_2026-05-08.pid",
+      "reason": "stale non-document process artifact"
+    }
+  ]
+}

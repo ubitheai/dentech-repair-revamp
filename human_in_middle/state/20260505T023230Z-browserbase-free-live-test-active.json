@@ -1,0 +1,33 @@
+{
+  "id": "20260505T023230Z-browserbase-free-live-test-active",
+  "provider": "browserbase",
+  "status": "waiting_for_human",
+  "createdAt": "2026-05-05T02:32:32.401Z",
+  "url": "https://example.com",
+  "label": "browserbase-free-live-test-active",
+  "reviewFile": "",
+  "notes": "",
+  "session": {
+    "id": "7f739523-f3f9-4cb5-a30c-58dc53bf2c17",
+    "sessionUrl": "https://www.browserbase.com/sessions/7f739523-f3f9-4cb5-a30c-58dc53bf2c17",
+    "debuggerUrl": "https://www.browserbase.com/devtools/inspector.html?wss=connect-v2.usw2.browserbase.com/debug/7f739523-f3f9-4cb5-a30c-58dc53bf2c17/devtools/page/2355EA5B5EB0C06C0B0A17BFF589B7F9?debug=true",
+    "connectUrlPresent": true
+  },
+  "browserSettings": {
+    "solveCaptchas": false,
+    "timeoutSeconds": 900
+  },
+  "page": {
+    "title": "Example Domain",
+    "url": "https://example.com/"
+  },
+  "humanInstructions": [
+    "Open the Browserbase session/debugger URL.",
+    "Review the application/form exactly as loaded.",
+    "Complete CAPTCHA/hCaptcha/2FA manually if present. Do not use bypass services.",
+    "Only submit if you approve final submission.",
+    "Reply to Ubi with submitted, not submitted, needs edits, or blocked, plus notes."
+  ],
+  "error": null,
+  "waitSeconds": 900
+}

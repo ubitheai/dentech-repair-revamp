@@ -1,0 +1,85 @@
+# Best-practices and security check output - 2026-05-06 UTC
+
+## Node syntax checks for workspace helpers
+OK ./accept_trello_dynamic.mjs
+OK ./accept_trello_full.mjs
+OK ./accept_trello_invite.mjs
+OK ./accept_trello_invite_with_code.mjs
+OK ./action_outage_calendar_followup.mjs
+OK ./fill_versapay_pre_submit.js
+OK ./handle_trello_batch_2026_05_06_1822.mjs
+OK ./handle_trello_email_2026_05_06_1845.mjs
+OK ./inspect_trello_otp.mjs
+OK ./pw-smoke-launch.js
+OK ./sweep_repo_maintenance_backlog_2026_05_06.mjs
+OK ./tmp_board_sweep.mjs
+OK ./tmp_card_actions.mjs
+OK ./tmp_fetch_repo_parent.mjs
+OK ./tmp_fetch_trello_lists.mjs
+OK ./tmp_find_backup_cards.mjs
+OK ./tmp_fix_child_priority.mjs
+OK ./tmp_handle_backlog_title_rule_comment.mjs
+OK ./tmp_handle_backups_agent_comment.mjs
+OK ./tmp_handle_cover_priority_Sey3AzqH.mjs
+OK ./tmp_handle_drive_time_child.mjs
+OK ./tmp_handle_em_dash_rule.mjs
+OK ./tmp_inspect_incomplete_card.mjs
+OK ./tmp_move_card_comment.mjs
+OK ./tmp_recent_board_actions.mjs
+OK ./tmp_remove_ubi_focus_impl.mjs
+OK ./tmp_trello_comments.mjs
+OK ./tmp_trello_get_card.mjs
+OK ./tmp_trello_patch_desc_line.mjs
+OK ./trello_assign_ownership.mjs
+OK ./trello_bridge/server.mjs
+OK ./trello_bridge/start_bridge.mjs
+OK ./trello_calendar_1to1_audit.mjs
+OK ./trello_comment.mjs
+OK ./trello_done_adjust_calendar.mjs
+OK ./trello_done_due_review.mjs
+OK ./trello_due_check.mjs
+OK ./trello_mark_handled.mjs
+OK ./trello_mention_daemon.mjs
+OK ./trello_orphaned_calendar_cleanup.mjs
+OK ./trello_pending_next.mjs
+OK ./trello_queue_worker.mjs
+OK ./trello_recent_actions_poll.mjs
+OK ./trello_style_card.mjs
+OK ./trello_two_week_deadline_check.mjs
+OK ./trello_webhook_pending.mjs
+
+## npm audit moderate+
+{
+  "auditReportVersion": 2,
+  "vulnerabilities": {},
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 40,
+      "dev": 0,
+      "optional": 1,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 40
+    }
+  }
+}
+
+## Package scripts
+{
+  "test": "echo \"Error: no test specified\" && exit 1"
+}
+
+## Git status
+No git repository at workspace root
+
+## Potential secret-pattern filenames, names only
+./reference/openclaw-docs/auth-credential-semantics.md
+./trello_bridge/.env

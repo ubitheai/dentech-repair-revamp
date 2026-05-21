@@ -1,0 +1,38 @@
+# Optional persistent image layer for Ubi's helper CLIs.
+# This bakes the CLIs into /usr/local/bin so OpenClaw skill checks see them without PATH hacks.
+# Build example:
+#   docker build -f infra/docker/Dockerfile.openclaw-ubi-tools \
+#     --build-arg OPENCLAW_BASE_IMAGE=<your-current-openclaw-image-with-browser-deps-and-gog> \
+#     -t openclaw-ubi-tools:local .
+
+ARG OPENCLAW_BASE_IMAGE=openclaw:local
+FROM ${OPENCLAW_BASE_IMAGE}
+
+USER root
+ARG GH_VERSION=2.92.0
+ARG OP_VERSION=2.34.0
+ARG GOPLACES_VERSION=0.4.0
+
+RUN set -eux; \
+  apt-get update; \
+  apt-get install -y --no-install-recommends ca-certificates curl tar unzip; \
+  rm -rf /var/lib/apt/lists/*; \
+  tmp="$(mktemp -d)"; \
+  cd "$tmp"; \
+  curl -fsSL -o gh.tar.gz "https://github.com/cli/cli/releases/download/v${GH_VERSION}/gh_${GH_VERSION}_linux_amd64.tar.gz"; \
+  tar -xzf gh.tar.gz; \
+  cp "gh_${GH_VERSION}_linux_amd64/bin/gh" /usr/local/bin/gh; \
+  chmod +x /usr/local/bin/gh; \
+  curl -fsSL -o op.zip "https://cache.agilebits.com/dist/1P/op2/pkg/v${OP_VERSION}/op_linux_amd64_v${OP_VERSION}.zip"; \
+  unzip -q op.zip; \
+  cp op /usr/local/bin/op; \
+  chmod +x /usr/local/bin/op; \
+  curl -fsSL -o goplaces.tar.gz "https://github.com/steipete/goplaces/releases/download/v${GOPLACES_VERSION}/goplaces_${GOPLACES_VERSION}_linux_amd64.tar.gz"; \
+  tar -xzf goplaces.tar.gz; \
+  cp goplaces /usr/local/bin/goplaces; \
+  chmod +x /usr/local/bin/goplaces; \
+  npm install -g @openai/codex@0.128.0; \
+  cd /; \
+  rm -rf "$tmp"
+
+USER node

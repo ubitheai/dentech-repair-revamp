@@ -1,0 +1,24 @@
+@adriellopez1 I did a first-pass shortlist for PC/web + Android calendar services that could realistically work for us:
+
+**Best practical pick: Microsoft Outlook / Microsoft 365 Calendar**
+- Works on web, Windows/PC, and Android via Outlook.
+- Strong shared calendars, invites, reminders, recurring events, and permissions.
+- Best if we want a mainstream Google Calendar replacement with fewer weird integration surprises.
+- Tradeoff: Microsoft account/ecosystem; privacy is not the main selling point.
+
+**Best web-first alternative: Zoho Calendar**
+- Zoho positions it as an online team calendar with Windows/Mac/Android/iOS access and sync with Google/Outlook/Apple.
+- Good for team/shared-calendar workflows, appointment scheduling, availability, and third-party calendar sync.
+- Tradeoff: another suite/ecosystem; Android UX needs hands-on testing before we commit.
+
+**Best shared operational calendar: Teamup**
+- Built around shared calendars, granular permission levels, web access, mobile access, and external collaborator visibility.
+- Good if the main need is “everyone can see/update the right schedule” without forcing everyone into one email provider.
+- Tradeoff: less of a personal email/calendar replacement than Outlook/Zoho.
+
+**Best privacy-focused options: Proton Calendar or Tuta Calendar**
+- Both are web + Android-friendly privacy alternatives.
+- Proton emphasizes end-to-end/zero-knowledge encryption and private scheduling.
+- Tradeoff: usually weaker for broad collaboration/integrations than Outlook/Zoho/Teamup.
+
+**My recommendation for our next step:** test 2 finalists instead of over-researching: Outlook Calendar for the default/general replacement, and Teamup if our real pain is shared visibility + permissions. If you want, I can make a quick test matrix next: shared calendar creation, Android notifications, recurring events, invite flow, Google import/export, and whether it maps cleanly to our “1 Trello Scheduled card = 1 calendar event” rule.

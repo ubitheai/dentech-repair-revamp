@@ -1,0 +1,3666 @@
+{
+  "doneMoves": [
+    {
+      "id": "69fbbf191e7002836ac16fb7",
+      "date": "2026-05-06T22:22:17.477Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb79f1c637c81fa4402331",
+          "name": "P2 - CHILD - Agent operations: scheduling, logs, alerts, and failure handling",
+          "idShort": 129,
+          "shortLink": "YIm2kyw9"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fbbf188327a324b54942b2",
+      "date": "2026-05-06T22:22:16.759Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb79f1b0c7f2cdfadfaa3f",
+          "name": "P2 - CHILD - Separate-branch PR proposal workflow",
+          "idShort": 128,
+          "shortLink": "SF0C73gA"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fbbf1840e782d2fda5c016",
+      "date": "2026-05-06T22:22:16.047Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb79f07c64cc6940c6b10d",
+          "name": "P2 - CHILD - Nightly internet research and knowledge update workflow",
+          "idShort": 127,
+          "shortLink": "F8q3Yp8H"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fbbf17549bf030454e0493",
+      "date": "2026-05-06T22:22:15.215Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb79f0fa0ca84fdebe466f",
+          "name": "P2 - CHILD - UBI-required changes implementation workflow",
+          "idShort": 126,
+          "shortLink": "RA8uWpXn"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fbbf16855bcb0063265596",
+      "date": "2026-05-06T22:22:14.532Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb79f02d9ea4d46a019fd0",
+          "name": "P2 - CHILD - Security audit workflow and risk reporting",
+          "idShort": 125,
+          "shortLink": "D10IPxxe"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fbbf159f05fa92e358148f",
+      "date": "2026-05-06T22:22:13.820Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb79f0616e4204bf539ad5",
+          "name": "P2 - CHILD - Best-practices checks for code quality, tests, lint, build, and maintainability",
+          "idShort": 124,
+          "shortLink": "CKkedBgl"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fbbe45e6b6dfbbda7640f7",
+      "date": "2026-05-06T22:18:45.855Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf98d39c1203816dbe9"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fbbd23eb9427834a713a32",
+          "name": "P2 - BLOCKER - Meaningful test gate for Marcos checks",
+          "idShort": 136,
+          "shortLink": "TXrLHlWh"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf98d39c1203816dbe9",
+          "name": "Blocked"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fbb8a62bddbb43bc5e88dd",
+      "date": "2026-05-06T21:54:46.881Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb9c2e7c404025847d0321",
+          "name": "P3 - Shorten card titles",
+          "idShort": 134,
+          "shortLink": "2bI73PrF"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb9ccac81e8429364e7757",
+      "date": "2026-05-06T19:55:54.603Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb7c6f4bbd971265faad1f",
+          "name": "P3 - New Ubi Focus list where you move items as you start working on them, there should only be 1 card at a time backlog should only be pending items",
+          "idShort": 130,
+          "shortLink": "FvhNMAcy"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb9c67d1ccce57eda614e6",
+      "date": "2026-05-06T19:54:15.649Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb9b6064e2b6c8608d709e",
+          "name": "P2 - em dash rule, they should not be used at all specifically in documents for my review there should be none",
+          "idShort": 133,
+          "shortLink": "VbrKact6"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb99caeca1921645a066bf",
+      "date": "2026-05-06T19:43:06.979Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb7c6f4bbd971265faad1f",
+          "name": "P3 - New Ubi Focus list where you move items as you start working on them, there should only be 1 card at a time backlog should only be pending items",
+          "idShort": 130,
+          "shortLink": "FvhNMAcy"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb8c9b91d376ff500ae828",
+      "date": "2026-05-06T18:46:51.971Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf98d39c1203816dbe9"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb4715d4b6482788520351",
+          "name": "P1 - Calendar priority audit done",
+          "idShort": 118,
+          "shortLink": "RguisEgo"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf98d39c1203816dbe9",
+          "name": "Blocked"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb7e2894f04bfb57a7bef0",
+      "date": "2026-05-06T17:45:12.803Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb7de1052c11dbc431d83c",
+          "name": "P3 - Fix calendar connection , what do you need from me exactly",
+          "idShort": 131,
+          "shortLink": "gDaFD5Gk"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb7dab32bf3105e04e56fa",
+      "date": "2026-05-06T17:43:07.269Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb79ef4feca52bf2a393a9",
+          "name": "P2 - CHILD - Inventory current codebase, services, and operational context",
+          "idShort": 123,
+          "shortLink": "Mloz5kz4"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb7ca466afd94c5040cde0",
+      "date": "2026-05-06T17:38:44.235Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb7c6f4bbd971265faad1f",
+          "name": "P3 - New Ubi Focus list where you move items as you start working on them, there should only be 1 card at a time backlog should only be pending items",
+          "idShort": 130,
+          "shortLink": "FvhNMAcy"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb7b100638b76e544f3991",
+      "date": "2026-05-06T17:32:00.393Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb79ef8a25fd476d3fa2c3",
+          "name": "P2 - CHILD - Define repo-maintenance agent scope and approval rules",
+          "idShort": 122,
+          "shortLink": "Sey3AzqH"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb49df2d4a0e6b397fe155",
+      "date": "2026-05-06T14:02:07.132Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb4715d4b6482788520351",
+          "name": "Why are we scheduling low priority items before high priority items don't we have a rule for this audit my current calendar",
+          "idShort": 118,
+          "shortLink": "RguisEgo"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb4124ea1178dbe162222c",
+      "date": "2026-05-06T13:24:52.517Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb3f788c67ee5d97f426ff",
+          "name": "If you create documents you want me to read they need to be in drive, shared with me otherwise I can't see them",
+          "idShort": 117,
+          "shortLink": "DG2nTOKK"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb3faa3a3330b77b4b1bf4",
+      "date": "2026-05-06T13:18:34.190Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fb3ef2edb77d87ea48f372",
+          "name": "Names should only be set once during the first pass where priority is assigned after that name should stay the same so it's easy to find and work with them",
+          "idShort": 116,
+          "shortLink": "WMe1XVPx"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb0da077c763df9a2fa0a8",
+      "date": "2026-05-06T09:45:04.348Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69f9ee72a2aefb4a97164ed1",
+          "name": "P2 - Plex media stack plan",
+          "idShort": 22,
+          "shortLink": "AA9mE7xx"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb0d9f0c4b446c52fdff9c",
+      "date": "2026-05-06T09:45:03.250Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69f9ee72a78b01f3a234cf39",
+          "name": "P2 - Investigate Plex delegation",
+          "idShort": 21,
+          "shortLink": "z4KQ3Lx2"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb0d9e5ec1b12cdb4baa2e",
+      "date": "2026-05-06T09:45:02.587Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa9f0d9d599a858db9c529",
+          "name": "P2 - Helper registry doc",
+          "idShort": 95,
+          "shortLink": "gitRhwbb"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fabd44459936a51a72f0ae",
+      "date": "2026-05-06T04:02:12.500Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fabca6d9c0d3c8af71cf31",
+          "name": "Tomorrow I need to focus on work, resechedule all the conflicts except dog walk and sciatica,",
+          "idShort": 115,
+          "shortLink": "QJFbxO4Z"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fabc5374ae3076ee502b54",
+      "date": "2026-05-06T03:58:11.459Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf98d39c1203816dbe9"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fabb69b64c0db3d241a580",
+          "name": "P1 - Profile photo safety boundary",
+          "idShort": 114,
+          "shortLink": "26pdhVHc"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf98d39c1203816dbe9",
+          "name": "Blocked"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fabb7a27d3988b0f904c61",
+      "date": "2026-05-06T03:54:34.731Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69faba3de2a8e2c5c2aba813",
+          "name": "done items should have due date updated to +24 hours",
+          "idShort": 112,
+          "shortLink": "NZhbYb5K"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fabb0db332943b403800d5",
+      "date": "2026-05-06T03:52:45.476Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fab55e8fa66733c4e07c20",
+          "name": "P2 - Cheryl review checked",
+          "idShort": 109,
+          "shortLink": "Bdt7SXl5"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fabb0c880bd3285f7a0cc2",
+      "date": "2026-05-06T03:52:44.623Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fab86b0f2d11f6b55aff73",
+          "name": "P1 - Review Wednesday schedule",
+          "idShort": 110,
+          "shortLink": "tO2z2DqK"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fabaa552a1496a69f4e98c",
+      "date": "2026-05-06T03:51:01.684Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fab8d0b1d30b8a831f732a",
+          "name": "P1 - Review restart authorization",
+          "idShort": 111,
+          "shortLink": "3IJjG6MI"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fab7cefff8ae7dcdc6e5ce",
+      "date": "2026-05-06T03:38:54.205Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fab55e8fa66733c4e07c20",
+          "name": "Cheryl nightly 3-day schedule review did not run, fix root cause and run",
+          "idShort": 109,
+          "shortLink": "Bdt7SXl5"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fab7cd7f07b88016127f88",
+      "date": "2026-05-06T03:38:53.173Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fab4df2ba883a0af38ca13",
+          "name": "Create a adriel working on this column and do not place or move items in this column come up with a better name for the column",
+          "idShort": 108,
+          "shortLink": "ERRVK5mP"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fab7cb80ad4360ce3d14f9",
+      "date": "2026-05-06T03:38:51.081Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fab409b957432a9c8b5256",
+          "name": "chron to clean up orphaned calendar events where trello has been marked as completeed every 6 hours",
+          "idShort": 107,
+          "shortLink": "X5KVN5Ec"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fab3343698c0b28b8ebec6",
+      "date": "2026-05-06T03:19:16.307Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa3652e837725c76394edc",
+          "name": "P1 - Clean room reset",
+          "idShort": 70,
+          "shortLink": "asQoUtfd"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69faac367f692d5a5be17337",
+      "date": "2026-05-06T02:49:26.293Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69faa9fe29fd41772567f26e",
+          "name": "P2 - Cabin for Knoxville trip",
+          "idShort": 99,
+          "shortLink": "YLDnH3LD"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69faaaa8dfd2f269465b1ce8",
+      "date": "2026-05-06T02:42:48.634Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69faaa4ce01fe9dd7e8da3a1",
+          "name": "P2 - Find TN cabin for boys trip",
+          "idShort": 100,
+          "shortLink": "FdBWPLcp"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69faa9169fbd2ea7e2fbc7b1",
+      "date": "2026-05-06T02:36:06.883Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69faa8f4c49129ddc5da7844",
+          "name": "Found my heat",
+          "idShort": 98,
+          "shortLink": "g6klHTqE"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69faa75992b45eaf2efac70b",
+      "date": "2026-05-06T02:28:41.779Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69faa6a0325ea93fc5087710",
+          "name": "find the completion check card and make it stop adding comments when it runs mark this as a child of that",
+          "idShort": 97,
+          "shortLink": "eyKan5jZ"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa9f0d43cb1adc6f452143",
+      "date": "2026-05-06T01:53:17.103Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa9ecdd9dcb16028e7a476",
+          "name": "are all the helpers we have going on recommended from the docs",
+          "idShort": 94,
+          "shortLink": "95CMSo0n"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa9bf716eabe0cf0cb38be",
+      "date": "2026-05-06T01:40:07.671Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa9bd24dc7ff91fe206db4",
+          "name": "is this board part of your memory, meaning you have context on all of these items or do you refer to the board and completed/archived items in other words are archived items available to you for reference?",
+          "idShort": 92,
+          "shortLink": "ELnaeY4s"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa9ba0d032ea4c1827cc3f",
+      "date": "2026-05-06T01:38:40.453Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa02bf553e56c164a4da29",
+          "name": "P1 - Upload review docs to Drive",
+          "idShort": 61,
+          "shortLink": "KxNhLGQu"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa993081421b244815e200",
+      "date": "2026-05-06T01:28:16.306Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa9830a997ab309ceacfcc",
+          "name": "P1 - Audit all cron jobs",
+          "idShort": 91,
+          "shortLink": "jRbv0DmU"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa97f0e747d5f751d8ac6a",
+      "date": "2026-05-06T01:22:56.872Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf98d39c1203816dbe9"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa96d2aaef8821511e42f0",
+          "name": "P1 - Plan cron rule updates",
+          "idShort": 90,
+          "shortLink": "2YO7lZ6B"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf98d39c1203816dbe9",
+          "name": "Blocked"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa96fe257fc86e9501ac3f",
+      "date": "2026-05-06T01:18:54.480Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa96777f2c988b36620c55",
+          "name": "P3 - due date should be 2 weeks from start date for it to be useful and not tied to calender schedule",
+          "idShort": 89,
+          "shortLink": "OhUyVtGP"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa968e514bbb7f2af6d874",
+      "date": "2026-05-06T01:17:02.089Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa9635e1f64e6b904467b5",
+          "name": "from now on @ me when replying to a comment I made",
+          "idShort": 88,
+          "shortLink": "EWD1AKma"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa959134eb51d5fe115a50",
+      "date": "2026-05-06T01:12:49.079Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa94be5aa75f539cc9a5ff",
+          "name": "I should be assigned to all items where an action item is required from me ie scheduled you should be assigned to items that you complete on your own, assign yourself before moving to done",
+          "idShort": 87,
+          "shortLink": "gGGjQufB"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa94108d51a9badb4030eb",
+      "date": "2026-05-06T01:06:24.311Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa93f42609069b1696b6cc",
+          "name": "just curios, dont make a change id like some downtime,  why is there a gap between fix the toilet and clean room rest",
+          "idShort": 86,
+          "shortLink": "yLGwW3mQ"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa8f96a3bd7ef3ff570caa",
+      "date": "2026-05-06T00:47:18.573Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa8f4d8811aaa55f12c209",
+          "name": "Investigate hello epics and if it would be something we can implement",
+          "idShort": 85,
+          "shortLink": "fkfp9XK3"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa8f280e7424bdbc0f05d4",
+      "date": "2026-05-06T00:45:28.152Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa8e8b3955084dc1942f24",
+          "name": "P1 - Start populating start dates during intake and start checking for 2 week deadline and pushing those items to get closed out. Add today's date to all items not completed currently and in the future make sure to apply the date at the same time as priority",
+          "idShort": 84,
+          "shortLink": "RO3ercKw"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa8c35bd5260ab1d27d967",
+      "date": "2026-05-06T00:32:53.912Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa8bd59be88dc5270ec402",
+          "name": "P1 - Why do we need scheduled and due today? Can't we combine",
+          "idShort": 83,
+          "shortLink": "FIgQbUmo"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa8647ecbba1fb824a0dad",
+      "date": "2026-05-06T00:07:35.969Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa85d0d921f08806fb6c4b",
+          "name": "Update time on items marked done to end at the next round 5 minutes mark that way if there are items that can be moved they get the remaining time ask clarifying questions and tag me if you need more info",
+          "idShort": 82,
+          "shortLink": "3CPwy8LD"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa84d2d373ac13cc5cefba",
+      "date": "2026-05-06T00:01:22.573Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf98812a955b4a7c6e7"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69f9ee707c80a7f9fd16da27",
+          "name": "P1 - Configure Places API",
+          "idShort": 16,
+          "shortLink": "RsP8I1XS"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf98812a955b4a7c6e7",
+          "name": "Due Today"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa8299574b03685c55b9e3",
+      "date": "2026-05-05T23:51:53.195Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa8268e239eb69e13f1bc3",
+          "name": "New or existing high priority items get  bumped to scheduled soonest and lower priority items get bumped until later unless I tell you otherwise",
+          "idShort": 81,
+          "shortLink": "jDjrx3vB"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa80b530891d5ad8ed6f1b",
+      "date": "2026-05-05T23:43:49.899Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa373ae080bbf3a9298348",
+          "name": "P1 - Meal prep chicken today",
+          "idShort": 71,
+          "shortLink": "9E196pT3"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa7ff83d529b2bfc281280",
+      "date": "2026-05-05T23:40:40.014Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa7f9f0f2d11f6b5e99737",
+          "name": "When Items are removed from a day and there is available time analysis should be completed for which priority items I should move up to take the available time just remember I have a hard stop of 8pm for work tasks - downtime take allowed until 9pm",
+          "idShort": 80,
+          "shortLink": "EXqf8pmZ"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa79876a8d9bfe40bc9b24",
+      "date": "2026-05-05T23:13:11.949Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf98812a955b4a7c6e7"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69f9ee6da2e58c848a43c237",
+          "name": "P1 - Couples therapy",
+          "idShort": 9,
+          "shortLink": "9jElPanI"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf98812a955b4a7c6e7",
+          "name": "Due Today"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa686e2e67d265b094cc8e",
+      "date": "2026-05-05T22:00:14.007Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf98812a955b4a7c6e7"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69f9ee6c316a7226b95b47b5",
+          "name": "P1 - Confirm actual hours / OT",
+          "idShort": 7,
+          "shortLink": "aDwEKO3o"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf98812a955b4a7c6e7",
+          "name": "Due Today"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa5d68bdd88093fca866d8",
+      "date": "2026-05-05T21:13:12.556Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa5cc1f08b9dffc826c436",
+          "name": "I need approval to restart, is everything that needs to be persisted setup so it comes back later?",
+          "idShort": 78,
+          "shortLink": "p2IwvKKu"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa5140ae4be35e008c9494",
+      "date": "2026-05-05T20:21:20.877Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69f9ee70ab99ea610b5eed7f",
+          "name": "P1 - Configure 1Password token",
+          "idShort": 17,
+          "shortLink": "gxyVO4Oa"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa508f4d9a8d40ba521de0",
+      "date": "2026-05-05T20:18:23.610Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa502b9214dfd805db04b2",
+          "name": "P3 - Currently unable to sort by priority need to update naming to have a prefix of P1 - , P2 - , or P3 - , audit current items and implement a rule",
+          "idShort": 77,
+          "shortLink": "ESEjdKdP"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa4d98e62b5ec1ec5f98c6",
+      "date": "2026-05-05T20:05:44.172Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa4d71e1f32eb3b04dabac",
+          "name": "investigate if planner is worth premium for trello",
+          "idShort": 76,
+          "shortLink": "g1aJZOB4"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa4aaef53f216dc9bb8af6",
+      "date": "2026-05-05T19:53:18.681Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa49bb2744209e1b9b06b3",
+          "name": "Relationship fix",
+          "idShort": 75,
+          "shortLink": "APwRgUeG"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa421c1c3c7af34dd2f787",
+      "date": "2026-05-05T19:16:44.179Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf98812a955b4a7c6e7"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69f9f6e2a78ce096a60b9196",
+          "name": "Sciatica routine — 2026-05-05",
+          "idShort": 46,
+          "shortLink": "Lfm0MdPu"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf98812a955b4a7c6e7",
+          "name": "Due Today"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa389d1e3b42b55b709955",
+      "date": "2026-05-05T18:36:13.441Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa3865a6a16c3ce04c5dd7",
+          "name": "Keep Trello titles short",
+          "idShort": 72,
+          "shortLink": "6dba5jzN"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa31b09fc5d335855d4ea6",
+      "date": "2026-05-05T18:06:40.669Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa3156c8c6ebefc3e1c6ec",
+          "name": "Research covers on cards and implement some color on the board but with meaning",
+          "idShort": 69,
+          "shortLink": "P3gtdXfI"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa30020f2d11f6b553f913",
+      "date": "2026-05-05T17:59:30.799Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa2fb049fddd11ee73bfc3",
+          "name": "Research if there's an issue with webhook for when I comment without @",
+          "idShort": 68,
+          "shortLink": "tqz8sLu9"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa2f35975acc6772ba6df8",
+      "date": "2026-05-05T17:56:05.328Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa2ef4680f410dc8fa668c",
+          "name": "New rule all scheduled Trello cards should have links to their respective calendar events",
+          "idShort": 67,
+          "shortLink": "kdqG8Cti"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa2dcd9451ae8bd93575de",
+      "date": "2026-05-05T17:50:05.283Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa2db77c20ac9e5714e771",
+          "name": "Don't mark items you finish as completed or archived, only move to done column and I will mark as completed after review",
+          "idShort": 66,
+          "shortLink": "poSFlTvA"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa2c20778cc1f08aa57ec9",
+      "date": "2026-05-05T17:42:56.909Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa2b187d0fa34faf8a7c1d",
+          "name": "Research agent best practices",
+          "idShort": 65,
+          "shortLink": "elr5Xkeb"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa1a18d4317cece229cde9",
+      "date": "2026-05-05T16:26:00.682Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa023bab99ea610b832ed2",
+          "name": "Include drive time in calendar",
+          "idShort": 60,
+          "shortLink": "7iITHgwm"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa1a18aa7f8000adef8b86",
+      "date": "2026-05-05T16:26:00.354Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69f9ee72a2aefb4a97164ed1",
+          "name": "Plex media manager/orchestrator agent plan",
+          "idShort": 22,
+          "shortLink": "AA9mE7xx"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa10880ee1bbcfa017ea6d",
+      "date": "2026-05-05T15:45:12.296Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf9437e13980b249f0d"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69f9ee72a78b01f3a234cf39",
+          "name": "Investigate Plex orchestrator and whether to delegate to an agent",
+          "idShort": 21,
+          "shortLink": "z4KQ3Lx2"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf9437e13980b249f0d",
+          "name": "Scheduled"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa104bb9304024a0fe9dec",
+      "date": "2026-05-05T15:44:11.541Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf98812a955b4a7c6e7"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa0dbf5ac3ccf2268a0085",
+          "name": "Ubi Trello mention intake test — safe to archive",
+          "idShort": 64,
+          "shortLink": "hoQ4angj"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf98812a955b4a7c6e7",
+          "name": "Due Today"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa08636d1ab1f88b803af6",
+      "date": "2026-05-05T15:10:27.940Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa06b516470ee1dca36d2a",
+          "name": "Ubi needs a profile picture just create one for yourself send it to me via telegram",
+          "idShort": 63,
+          "shortLink": "ufNpJ1c5"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa064d8ba868c6b9b7470a",
+      "date": "2026-05-05T15:01:33.846Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69fa023bab99ea610b832ed2",
+          "name": "Include drive time in calendar",
+          "idShort": 60,
+          "shortLink": "7iITHgwm"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69f9f314dcc021ffeedad27a",
+      "date": "2026-05-05T13:39:32.905Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf98812a955b4a7c6e7"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69f9ee74090e32cf47a64ee5",
+          "name": "Set up Trello login/API + webhooks for Ubi Kanban",
+          "idShort": 25,
+          "shortLink": "P6SCSBYa"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf98812a955b4a7c6e7",
+          "name": "Due Today"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69f9f314b1a3e7485758a9b3",
+      "date": "2026-05-05T13:39:32.609Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf98812a955b4a7c6e7"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69f9ee71632443880327c67f",
+          "name": "Set up Trello board + webhook from PC",
+          "idShort": 20,
+          "shortLink": "iDm9XZp1"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf98812a955b4a7c6e7",
+          "name": "Due Today"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69f9ed0b5e3bcfe1d35e4a20",
+      "date": "2026-05-05T13:13:47.958Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "idList": "69f9ecf960ef5b65d37b7d6e"
+        },
+        "card": {
+          "idList": "69f9ecf9583e6a7eeb814a6f",
+          "id": "69f9ed0a3c71bf1376ac3cbf",
+          "name": "Ubi webhook test — safe to archive",
+          "idShort": 1,
+          "shortLink": "j6yKb9pZ"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "listBefore": {
+          "id": "69f9ecf960ef5b65d37b7d6e",
+          "name": "Backlog"
+        },
+        "listAfter": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    }
+  ],
+  "dueCompleteTrue": [
+    {
+      "id": "69fbbf191e7002836ac17005",
+      "date": "2026-05-06T22:22:17.611Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "dueComplete": false
+        },
+        "card": {
+          "dueComplete": true,
+          "dateCompleted": "2026-05-06T22:22:17.599Z",
+          "id": "69fb79f1c637c81fa4402331",
+          "name": "P2 - CHILD - Agent operations: scheduling, logs, alerts, and failure handling",
+          "idShort": 129,
+          "shortLink": "YIm2kyw9"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "list": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fbbf188327a324b5494300",
+      "date": "2026-05-06T22:22:16.891Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "dueComplete": false
+        },
+        "card": {
+          "dueComplete": true,
+          "dateCompleted": "2026-05-06T22:22:16.879Z",
+          "id": "69fb79f1b0c7f2cdfadfaa3f",
+          "name": "P2 - CHILD - Separate-branch PR proposal workflow",
+          "idShort": 128,
+          "shortLink": "SF0C73gA"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "list": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fbbf1840e782d2fda5c064",
+      "date": "2026-05-06T22:22:16.185Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "dueComplete": false
+        },
+        "card": {
+          "dueComplete": true,
+          "dateCompleted": "2026-05-06T22:22:16.173Z",
+          "id": "69fb79f07c64cc6940c6b10d",
+          "name": "P2 - CHILD - Nightly internet research and knowledge update workflow",
+          "idShort": 127,
+          "shortLink": "F8q3Yp8H"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "list": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fbbf17549bf030454e04e1",
+      "date": "2026-05-06T22:22:15.348Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "dueComplete": false
+        },
+        "card": {
+          "dueComplete": true,
+          "dateCompleted": "2026-05-06T22:22:15.336Z",
+          "id": "69fb79f0fa0ca84fdebe466f",
+          "name": "P2 - CHILD - UBI-required changes implementation workflow",
+          "idShort": 126,
+          "shortLink": "RA8uWpXn"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "list": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fbbf16855bcb00632655e4",
+      "date": "2026-05-06T22:22:14.663Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "dueComplete": false
+        },
+        "card": {
+          "dueComplete": true,
+          "dateCompleted": "2026-05-06T22:22:14.647Z",
+          "id": "69fb79f02d9ea4d46a019fd0",
+          "name": "P2 - CHILD - Security audit workflow and risk reporting",
+          "idShort": 125,
+          "shortLink": "D10IPxxe"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "list": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fbbf159f05fa92e35814dd",
+      "date": "2026-05-06T22:22:13.964Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "dueComplete": false
+        },
+        "card": {
+          "dueComplete": true,
+          "dateCompleted": "2026-05-06T22:22:13.951Z",
+          "id": "69fb79f0616e4204bf539ad5",
+          "name": "P2 - CHILD - Best-practices checks for code quality, tests, lint, build, and maintainability",
+          "idShort": 124,
+          "shortLink": "CKkedBgl"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "list": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb9ccac81e8429364e7780",
+      "date": "2026-05-06T19:55:54.682Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "dueComplete": false
+        },
+        "card": {
+          "dueComplete": true,
+          "dateCompleted": "2026-05-06T19:55:54.668Z",
+          "id": "69fb7c6f4bbd971265faad1f",
+          "name": "P3 - New Ubi Focus list where you move items as you start working on them, there should only be 1 card at a time backlog should only be pending items",
+          "idShort": 130,
+          "shortLink": "FvhNMAcy"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "list": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fb7ca466afd94c5040ce08",
+      "date": "2026-05-06T17:38:44.326Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "dueComplete": false
+        },
+        "card": {
+          "dueComplete": true,
+          "dateCompleted": "2026-05-06T17:38:44.313Z",
+          "id": "69fb7c6f4bbd971265faad1f",
+          "name": "P3 - New Ubi Focus list where you move items as you start working on them, there should only be 1 card at a time backlog should only be pending items",
+          "idShort": 130,
+          "shortLink": "FvhNMAcy"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "list": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fabaa652a1496a69f4ea4b",
+      "date": "2026-05-06T03:51:02.109Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "dueComplete": false
+        },
+        "card": {
+          "dueComplete": true,
+          "dateCompleted": "2026-05-06T03:51:02.093Z",
+          "id": "69fab8d0b1d30b8a831f732a",
+          "name": "P1 - Restart audit ready",
+          "idShort": 111,
+          "shortLink": "3IJjG6MI"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "list": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa2c21778cc1f08aa57f3b",
+      "date": "2026-05-05T17:42:57.044Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "dueComplete": false
+        },
+        "card": {
+          "dueComplete": true,
+          "dateCompleted": "2026-05-05T17:42:57.014Z",
+          "id": "69fa2b187d0fa34faf8a7c1d",
+          "name": "Research agent best practices",
+          "idShort": 65,
+          "shortLink": "elr5Xkeb"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "list": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa121e8401dcbcdcf5afd9",
+      "date": "2026-05-05T15:51:58.339Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "dueComplete": false
+        },
+        "card": {
+          "dueComplete": true,
+          "dateCompleted": "2026-05-05T15:51:58.318Z",
+          "id": "69fa023bab99ea610b832ed2",
+          "name": "Include drive time in calendar",
+          "idShort": 60,
+          "shortLink": "7iITHgwm"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "list": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    },
+    {
+      "id": "69fa10880ee1bbcfa017eaee",
+      "date": "2026-05-05T15:45:12.548Z",
+      "type": "updateCard",
+      "data": {
+        "old": {
+          "dueComplete": false
+        },
+        "card": {
+          "dueComplete": true,
+          "dateCompleted": "2026-05-05T15:45:12.526Z",
+          "id": "69f9ee72a78b01f3a234cf39",
+          "name": "Investigate Plex orchestrator and whether to delegate to an agent",
+          "idShort": 21,
+          "shortLink": "z4KQ3Lx2"
+        },
+        "board": {
+          "id": "69f96aafc342ad1c89f48e0c",
+          "name": "Ubi Command Board",
+          "shortLink": "sKapJDvB"
+        },
+        "list": {
+          "id": "69f9ecf9583e6a7eeb814a6f",
+          "name": "Done"
+        }
+      },
+      "memberCreator": {
+        "id": "69f9d4b24b7f58666dad1680",
+        "activityBlocked": false,
+        "avatarHash": "ca0d3f95462b6f89e89e0c0f6b27e860",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/69f9d4b24b7f58666dad1680/ca0d3f95462b6f89e89e0c0f6b27e860",
+        "fullName": "ubitheai",
+        "idMemberReferrer": null,
+        "initials": "U",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "ubitheai1"
+      }
+    }
+  ]
+}

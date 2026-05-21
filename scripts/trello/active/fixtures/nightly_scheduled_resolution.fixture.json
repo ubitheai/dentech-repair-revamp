@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Scheduled",
+    "closed": false,
+    "cards": [
+      {
+        "name": "P2 - Ubi-only helper check",
+        "shortUrl": "https://trello.example/c/ubi",
+        "desc": "ubi-only\nCalendar event: https://www.google.com/calendar/event?eid=abc\nCalendar time: Tue May 12, 8:00–8:30 PM MDT"
+      },
+      {
+        "name": "P1 - Upload therapy transcripts",
+        "shortUrl": "https://trello.example/c/human",
+        "desc": "Calendar event: https://www.google.com/calendar/event?eid=def\nCalendar time: Tue May 12, 8:00–8:30 PM MDT"
+      },
+      {
+        "name": "P2 - Configure paid backup",
+        "shortUrl": "https://trello.example/c/gated",
+        "desc": "Blocked until Adriel approves paid provider and credentials. Calendar event: https://www.google.com/calendar/event?eid=ghi"
+      },
+      {
+        "name": "P2 - Calendar duplicate",
+        "shortUrl": "https://trello.example/c/cheryl",
+        "desc": "Calendar event: https://www.google.com/calendar/event?eid=one\nCalendar event: https://www.google.com/calendar/event?eid=two"
+      }
+    ]
+  }
+]

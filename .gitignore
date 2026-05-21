@@ -1,24 +1,12 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+/trello_bridge/state/actionable.jsonl
+/trello_bridge/state/events.jsonl
+/trello_bridge/state/*.jsonl
+/trello_bridge/state/*.json
+/trello_bridge/state/*.log
+/trello_bridge/state/*.pid
+/trello_bridge/state/*.lock
+/trello_bridge/.env
+/memory/.dreams/
+/memory/heartbeat-state.json
+/hooks/*/startup-hook.log
+/hooks/*/*.log

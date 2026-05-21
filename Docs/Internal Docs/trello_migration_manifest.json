@@ -1,0 +1,215 @@
+{
+  "at": "2026-05-05T13:19:49.115Z",
+  "boardId": "69f96aafc342ad1c89f48e0c",
+  "boardUrl": "https://trello.com/b/sKapJDvB/ubi-command-board",
+  "cards": [
+    {
+      "localId": "confirm-therapy-intake-2026-05-04",
+      "title": "Confirm therapy intake forms completed",
+      "localColumn": "done",
+      "trelloList": "Done",
+      "trelloCardId": "69f9ee6a11a4161149105694",
+      "trelloShortUrl": "https://trello.com/c/x9pBYCzp"
+    },
+    {
+      "localId": "versapay-browserbase-handoff",
+      "title": "Versapay QA Engineer — Browserbase review/final-submit handoff",
+      "localColumn": "due_today",
+      "trelloList": "Due Today",
+      "trelloCardId": "69f9ee6a6f93e7fd72e340ff",
+      "trelloShortUrl": "https://trello.com/c/Xyv4yAJe"
+    },
+    {
+      "localId": "reveal-tech-review",
+      "title": "Review Reveal Technology QA Engineer draft",
+      "localColumn": "waiting_adriel",
+      "trelloList": "Waiting for Adriel",
+      "trelloCardId": "69f9ee6a315ef88aa23c985f",
+      "trelloShortUrl": "https://trello.com/c/vlrMwZf0"
+    },
+    {
+      "localId": "setup-kanban-confirmation-loop",
+      "title": "Build Kanban + completion confirmation loop",
+      "localColumn": "done",
+      "trelloList": "Done",
+      "trelloCardId": "69f9ee6b7d68df7920213579",
+      "trelloShortUrl": "https://trello.com/c/Vdwbrc3p"
+    },
+    {
+      "localId": "google-sheets-api-hours",
+      "title": "Enable Google Sheets API and migrate hours tracker",
+      "localColumn": "blocked",
+      "trelloList": "Blocked",
+      "trelloCardId": "69f9ee6b680efa9bb0cb4031",
+      "trelloShortUrl": "https://trello.com/c/vuX2V4P5"
+    },
+    {
+      "localId": "daily-hours-confirmation-2026-05-05",
+      "title": "Confirm today’s actual hours / OT after work",
+      "localColumn": "due_today",
+      "trelloList": "Due Today",
+      "trelloCardId": "69f9ee6c316a7226b95b47b5",
+      "trelloShortUrl": "https://trello.com/c/aDwEKO3o"
+    },
+    {
+      "localId": "dog-walk-2026-05-05",
+      "title": "Dog walk",
+      "localColumn": "due_today",
+      "trelloList": "Due Today",
+      "trelloCardId": "69f9ee6cfd3b0725b2f3ebd7",
+      "trelloShortUrl": "https://trello.com/c/g584TZYe"
+    },
+    {
+      "localId": "couples-therapy-2026-05-05",
+      "title": "Couples therapy at People House",
+      "localColumn": "due_today",
+      "trelloList": "Due Today",
+      "trelloCardId": "69f9ee6da2e58c848a43c237",
+      "trelloShortUrl": "https://trello.com/c/9jElPanI"
+    },
+    {
+      "localId": "date-fire-on-the-mountain-2026-05-05",
+      "title": "Date: Fire on the Mountain",
+      "localColumn": "due_today",
+      "trelloList": "Due Today",
+      "trelloCardId": "69f9ee6df26957764b2afec9",
+      "trelloShortUrl": "https://trello.com/c/mXIYJ8mR"
+    },
+    {
+      "localId": "xfinity-admin-2026-05-06",
+      "title": "Xfinity admin: switch/cancel + lower-rate research",
+      "localColumn": "scheduled",
+      "trelloList": "Scheduled",
+      "trelloCardId": "69f9ee6e8e71c01bfa412cf6",
+      "trelloShortUrl": "https://trello.com/c/WapcDE2A"
+    },
+    {
+      "localId": "planet-fitness-2026-05-06",
+      "title": "Planet Fitness workout — sciatica-smart",
+      "localColumn": "scheduled",
+      "trelloList": "Scheduled",
+      "trelloCardId": "69f9ee6e7e5b002901ddc6ca",
+      "trelloShortUrl": "https://trello.com/c/RTpCFEjQ"
+    },
+    {
+      "localId": "credit-admin-2026-05-08",
+      "title": "Credit card/admin check",
+      "localColumn": "scheduled",
+      "trelloList": "Scheduled",
+      "trelloCardId": "69f9ee6e62bb12a795028333",
+      "trelloShortUrl": "https://trello.com/c/sCgQBLG7"
+    },
+    {
+      "localId": "sptech-services-pricing-page",
+      "title": "SP Tech Repair services/pricing/client-intake page",
+      "localColumn": "done",
+      "trelloList": "Done",
+      "trelloCardId": "69f9ee6fed1cca540dfd79f2",
+      "trelloShortUrl": "https://trello.com/c/TZD6HTlF"
+    },
+    {
+      "localId": "sptech-github-repo",
+      "title": "Move SP Tech Repair site into GitHub repo",
+      "localColumn": "blocked",
+      "trelloList": "Blocked",
+      "trelloCardId": "69f9ee6f55f25a275fc1d3ba",
+      "trelloShortUrl": "https://trello.com/c/41L3GkdT"
+    },
+    {
+      "localId": "goplaces-api-key-client-leads",
+      "title": "Configure Google Places API for client lead lists",
+      "localColumn": "blocked",
+      "trelloList": "Blocked",
+      "trelloCardId": "69f9ee707c80a7f9fd16da27",
+      "trelloShortUrl": "https://trello.com/c/RsP8I1XS"
+    },
+    {
+      "localId": "onepassword-token",
+      "title": "Configure 1Password service account token",
+      "localColumn": "blocked",
+      "trelloList": "Blocked",
+      "trelloCardId": "69f9ee70ab99ea610b5eed7f",
+      "trelloShortUrl": "https://trello.com/c/gxyVO4Oa"
+    },
+    {
+      "localId": "github-token",
+      "title": "Configure GitHub CLI/token",
+      "localColumn": "blocked",
+      "trelloList": "Blocked",
+      "trelloCardId": "69f9ee70d91cb03a5ca62bd0",
+      "trelloShortUrl": "https://trello.com/c/HVGtSmU5"
+    },
+    {
+      "localId": "persist-helper-cli-path",
+      "title": "Persist helper CLI PATH / bake tools into image",
+      "localColumn": "done",
+      "trelloList": "Done",
+      "trelloCardId": "69f9ee71c87397607ad44cac",
+      "trelloShortUrl": "https://trello.com/c/jJ4JnNvp"
+    },
+    {
+      "localId": "trello-webhook-pc-setup",
+      "title": "Set up Trello board + webhook from PC",
+      "localColumn": "due_today",
+      "trelloList": "Due Today",
+      "trelloCardId": "69f9ee71632443880327c67f",
+      "trelloShortUrl": "https://trello.com/c/iDm9XZp1"
+    },
+    {
+      "localId": "investigate-plex-orchestrator-agent",
+      "title": "Investigate Plex orchestrator and whether to delegate to an agent",
+      "localColumn": "done",
+      "trelloList": "Done",
+      "trelloCardId": "69f9ee72a78b01f3a234cf39",
+      "trelloShortUrl": "https://trello.com/c/z4KQ3Lx2"
+    },
+    {
+      "localId": "plex-media-manager-agent-plan",
+      "title": "Plex media manager/orchestrator agent plan",
+      "localColumn": "done",
+      "trelloList": "Done",
+      "trelloCardId": "69f9ee72a2aefb4a97164ed1",
+      "trelloShortUrl": "https://trello.com/c/AA9mE7xx"
+    },
+    {
+      "localId": "sciatica-routine-2026-05-05",
+      "title": "35-min sciatica routine",
+      "localColumn": "due_today",
+      "trelloList": "Due Today",
+      "trelloCardId": "69f9ee733d529b2bfc0ee88d",
+      "trelloShortUrl": "https://trello.com/c/n1HVFQdX"
+    },
+    {
+      "localId": "fix-toilet-2026-05-05",
+      "title": "Fix the toilet",
+      "localColumn": "due_today",
+      "trelloList": "Due Today",
+      "trelloCardId": "69f9ee736ce1f2d2aa680b85",
+      "trelloShortUrl": "https://trello.com/c/1wl6GmiE"
+    },
+    {
+      "localId": "trello-hooks-setup-2026-05-05",
+      "title": "Set up Trello login/API + webhooks for Ubi Kanban",
+      "localColumn": "due_today",
+      "trelloList": "Due Today",
+      "trelloCardId": "69f9ee74090e32cf47a64ee5",
+      "trelloShortUrl": "https://trello.com/c/P6SCSBYa"
+    },
+    {
+      "localId": "openclaw-backups-config-2026-05-05",
+      "title": "Configure backups for Ubi/OpenClaw workspace and config",
+      "localColumn": "waiting_adriel",
+      "trelloList": "Waiting for Adriel",
+      "trelloCardId": "69f9ee74456904247b7e0599",
+      "trelloShortUrl": "https://trello.com/c/1OlQLAPP"
+    },
+    {
+      "localId": "termgrid-manual-qa-review",
+      "title": "Review Termgrid Manual QA Engineer draft",
+      "localColumn": "waiting_adriel",
+      "trelloList": "Waiting for Adriel",
+      "trelloCardId": "69f9ee744fc2e53f8ea893cf",
+      "trelloShortUrl": "https://trello.com/c/OaEoncF1"
+    }
+  ]
+}

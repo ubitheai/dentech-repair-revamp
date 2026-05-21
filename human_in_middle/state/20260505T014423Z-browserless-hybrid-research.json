@@ -1,0 +1,419 @@
+{
+  "id": "20260505T014423Z-browserless-hybrid-research",
+  "createdAt": "2026-05-05T01:44:23.391550+00:00",
+  "status": "waiting_for_human",
+  "url": "https://docs.browserless.io/baas/interactive-browser-sessions/hybrid-automation",
+  "label": "browserless-hybrid-research",
+  "notes": "Research reference for human-in-the-middle CAPTCHA/application review handoff.",
+  "reviewFile": "/home/node/.openclaw/workspace/human_in_middle/README.md",
+  "browser": {
+    "profile": "openclaw",
+    "cdpUrlInternal": "http://127.0.0.1:18800",
+    "opened": {
+      "targetId": "2E12B1F63E3CEE832375E46283188C0F",
+      "title": "docs.browserless.io/baas/interactive-browser-sessions/hybrid-automation",
+      "url": "https://docs.browserless.io/baas/interactive-browser-sessions/hybrid-automation",
+      "wsUrl": "ws://127.0.0.1:18800/devtools/page/2E12B1F63E3CEE832375E46283188C0F",
+      "type": "page"
+    },
+    "tabs": [
+      {
+        "description": "",
+        "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@6b5a1b80ccc1e8a4967901d8e58fc2e162cdf050/inspector.html?ws=127.0.0.1:18800/devtools/page/2E12B1F63E3CEE832375E46283188C0F",
+        "faviconUrl": "https://docs.browserless.io/img/favicon.svg",
+        "id": "2E12B1F63E3CEE832375E46283188C0F",
+        "title": "Hybrid Automation | Browserless Documentation",
+        "type": "page",
+        "url": "https://docs.browserless.io/baas/interactive-browser-sessions/hybrid-automation",
+        "webSocketDebuggerUrl": "ws://127.0.0.1:18800/devtools/page/2E12B1F63E3CEE832375E46283188C0F"
+      },
+      {
+        "description": "",
+        "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@6b5a1b80ccc1e8a4967901d8e58fc2e162cdf050/inspector.html?ws=127.0.0.1:18800/devtools/page/5B997654D11F3A19775A690B20EC3011",
+        "faviconUrl": "https://docs.browserless.io/img/favicon.svg",
+        "id": "5B997654D11F3A19775A690B20EC3011",
+        "parentId": "2E12B1F63E3CEE832375E46283188C0F",
+        "title": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&amp;k=6Lck4YwlAAAAAEIE1hR--varWp0qu9F-8-emQn2v&amp;co=aHR0cHM6Ly9kb2NzLmJyb3dzZXJsZXNzLmlvOjQ0Mw..&amp;hl=en&amp;v=dNfi_jsbkQb4Hbw7F1b82Uia&amp;size=invisible&amp;anchor-ms=20000&amp;execute-ms=30000&amp;cb=jxw68zjzppne",
+        "type": "iframe",
+        "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6Lck4YwlAAAAAEIE1hR--varWp0qu9F-8-emQn2v&co=aHR0cHM6Ly9kb2NzLmJyb3dzZXJsZXNzLmlvOjQ0Mw..&hl=en&v=dNfi_jsbkQb4Hbw7F1b82Uia&size=invisible&anchor-ms=20000&execute-ms=30000&cb=jxw68zjzppne",
+        "webSocketDebuggerUrl": "ws://127.0.0.1:18800/devtools/page/5B997654D11F3A19775A690B20EC3011"
+      },
+      {
+        "description": "",
+        "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@6b5a1b80ccc1e8a4967901d8e58fc2e162cdf050/inspector.html?ws=127.0.0.1:18800/devtools/page/927099379ACEFD015880BCECDD710753",
+        "id": "927099379ACEFD015880BCECDD710753",
+        "title": "Example Domain",
+        "type": "page",
+        "url": "https://example.com/",
+        "webSocketDebuggerUrl": "ws://127.0.0.1:18800/devtools/page/927099379ACEFD015880BCECDD710753"
+      },
+      {
+        "description": "",
+        "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@6b5a1b80ccc1e8a4967901d8e58fc2e162cdf050/inspector.html?ws=127.0.0.1:18800/devtools/page/6B4400E5390631BCDDBA69CEA457E0EE",
+        "faviconUrl": "https://sptechrepair-ubi-preview.netlify.app/assets/logo-sp-minimal-mark.svg",
+        "id": "6B4400E5390631BCDDBA69CEA457E0EE",
+        "title": "SP Tech Repair | St. Petersburg Web Design &amp; Remote Tech Support",
+        "type": "page",
+        "url": "https://sptechrepair-ubi-preview.netlify.app/",
+        "webSocketDebuggerUrl": "ws://127.0.0.1:18800/devtools/page/6B4400E5390631BCDDBA69CEA457E0EE"
+      },
+      {
+        "description": "",
+        "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@6b5a1b80ccc1e8a4967901d8e58fc2e162cdf050/inspector.html?ws=127.0.0.1:18800/devtools/page/0A2F570DE50BF4E5E503F15749642C03",
+        "id": "0A2F570DE50BF4E5E503F15749642C03",
+        "title": "Example Domain",
+        "type": "page",
+        "url": "https://example.com/",
+        "webSocketDebuggerUrl": "ws://127.0.0.1:18800/devtools/page/0A2F570DE50BF4E5E503F15749642C03"
+      },
+      {
+        "description": "",
+        "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@6b5a1b80ccc1e8a4967901d8e58fc2e162cdf050/inspector.html?ws=127.0.0.1:18800/devtools/page/FA753AD7C4986D3923F818320FC3D1FF",
+        "id": "FA753AD7C4986D3923F818320FC3D1FF",
+        "title": "New Tab",
+        "type": "page",
+        "url": "chrome://newtab/",
+        "webSocketDebuggerUrl": "ws://127.0.0.1:18800/devtools/page/FA753AD7C4986D3923F818320FC3D1FF"
+      },
+      {
+        "description": "",
+        "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@6b5a1b80ccc1e8a4967901d8e58fc2e162cdf050/inspector.html?ws=127.0.0.1:18800/devtools/page/C012D976BAB5174D1273CAC1E2D0FAE3",
+        "id": "C012D976BAB5174D1273CAC1E2D0FAE3",
+        "parentId": "FA753AD7C4986D3923F818320FC3D1FF",
+        "title": "chrome-untrusted://new-tab-page/one-google-bar?paramsencoded=",
+        "type": "iframe",
+        "url": "chrome-untrusted://new-tab-page/one-google-bar?paramsencoded=",
+        "webSocketDebuggerUrl": "ws://127.0.0.1:18800/devtools/page/C012D976BAB5174D1273CAC1E2D0FAE3"
+      },
+      {
+        "description": "",
+        "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@6b5a1b80ccc1e8a4967901d8e58fc2e162cdf050/inspector.html?ws=127.0.0.1:18800/devtools/page/70FFE96ACA58561D769CD2F09A9B2506",
+        "id": "70FFE96ACA58561D769CD2F09A9B2506",
+        "title": "https://www.google.com/recaptcha/enterprise/webworker.js?hl=en&amp;v=dNfi_jsbkQb4Hbw7F1b82Uia",
+        "type": "worker",
+        "url": "https://www.google.com/recaptcha/enterprise/webworker.js?hl=en&v=dNfi_jsbkQb4Hbw7F1b82Uia",
+        "webSocketDebuggerUrl": "ws://127.0.0.1:18800/devtools/page/70FFE96ACA58561D769CD2F09A9B2506"
+      }
+    ]
+  },
+  "snapshot": {
+    "ok": true,
+    "format": "ai",
+    "targetId": "2E12B1F63E3CEE832375E46283188C0F",
+    "url": "https://docs.browserless.io/baas/interactive-browser-sessions/hybrid-automation",
+    "snapshot": "- document:\n  - region \"Skip to main content\" [ref=e1]:\n    - link \"Skip to main content\" [ref=e2]:\n      - /url: \"#__docusaurus_skipToContent_fallback\"\n  - navigation \"Main\" [ref=e3]:\n    - button \"Toggle navigation bar\" [ref=e4]\n    - link \"Browserless.io logo Browserless.io\" [ref=e5]:\n      - /url: /\n      - img \"Browserless.io logo\"\n      - text: Browserless.io\n    - button \"Toggle search\" [ref=e6]:\n      - img\n    - button \"Ask AI\" [ref=e7]\n  - main:\n    - article:\n      - navigation \"Breadcrumbs\" [ref=e8]:\n        - list:\n          - listitem:\n            - link \"Home page\" [ref=e9]:\n              - /url: /\n              - img\n          - listitem: Interactive Browser Sessions\n          - listitem: Hybrid Automation\n      - text: \"Version: v2\"\n      - button \"Open in AI Assistant\" [ref=e10]:\n        - img\n        - text: Open in ChatGPT\n        - img\n      - button \"On this page\" [ref=e11]\n      - heading \"Hybrid Automation\" [ref=e12] [level=1]\n      - img\n      - text: info\n      - paragraph: Hybrid Automation is only available on paid plans.\n      - paragraph: Hybrid automation lets you pause an automated script, hand control to a human via a secure live URL, and resume automation once they finish. Use it for login flows, 2FA, CAPTCHAs, or any step that requires human judgment.\n      - paragraph:\n        - img \"hybrid automation preview\"\n      - heading \"How It WorksDirect link to How It Works\" [ref=e13] [level=2]:\n        - text: How It Works\n        - link \"Direct link to How It Works\" [ref=e14]:\n          - /url: \"#how-it-works\"\n          - text: \"#\"\n      - paragraph:\n        - text: Create a\n        - code: liveURL\n        - text: through CDP and Browserless returns a one-time, shareable link. No API tokens are exposed and no extra software is needed. For advanced patterns like multi-stage workflows, read-only monitoring, and bandwidth optimization, see\n        - link \"Advanced Hybrid Automation Configurations\" [ref=e15]:\n          - /url: /baas/advanced-configurations/hybrid-automation-configurations\n        - text: .\n      - table:\n        - rowgroup:\n          - row \"Behavior Default Override\":\n            - columnheader \"Behavior\" [ref=e16]\n            - columnheader \"Default\" [ref=e17]\n            - columnheader \"Override\" [ref=e18]\n        - rowgroup:\n          - 'row \"Viewport Resizes to match the end user''s screen resizable: false to keep the current viewport\"':\n            - cell \"Viewport\" [ref=e19]:\n              - strong: Viewport\n            - cell \"Resizes to match the end user's screen\" [ref=e20]\n            - 'cell \"resizable: false to keep the current viewport\"':\n              - code: \"resizable: false\"\n              - text: to keep the current viewport\n          - 'row \"Interaction Click, type, scroll, touch, and tap enabled interactable: false to block all input (view-only mode)\"':\n            - cell \"Interaction\" [ref=e21]:\n              - strong: Interaction\n            - cell \"Click, type, scroll, touch, and tap enabled\" [ref=e22]\n            - 'cell \"interactable: false to block all input (view-only mode)\"':\n              - code: \"interactable: false\"\n              - text: to block all input (view-only mode)\n          - 'row \"Stream quality Full quality compressed video quality: 1-100 to reduce bandwidth (useful for mobile)\"':\n            - cell \"Stream quality\" [ref=e23]:\n              - strong: Stream quality\n            - cell \"Full quality compressed video\" [ref=e24]\n            - 'cell \"quality: 1-100 to reduce bandwidth (useful for mobile)\"':\n              - code: \"quality: 1-100\"\n              - text: to reduce bandwidth (useful for mobile)\n          - 'row \"Tab scope Only the page used to create the URL showBrowserInterface: true to stream all tabs (may increase CAPTCHA challenges)\"':\n            - cell \"Tab scope\" [ref=e25]:\n              - strong: Tab scope\n            - cell \"Only the page used to create the URL\" [ref=e26]\n            - 'cell \"showBrowserInterface: true to stream all tabs (may increase CAPTCHA challenges)\"':\n              - code: \"showBrowserInterface: true\"\n              - text: to stream all tabs (may increase CAPTCHA challenges)\n          - row \"Events None Listen for Browserless.liveComplete and Browserless.captchaFound\":\n            - cell \"Events\" [ref=e27]:\n              - strong: Events\n            - cell \"None\" [ref=e28]\n            - cell \"Listen for Browserless.liveComplete and Browserless.captchaFound\" [ref=e29]:\n              - text: Listen for\n              - code: Browserless.liveComplete\n              - text: and\n              - code: Browserless.captchaFound\n      - heading \"Basic ImplementationDirect link to Basic Implementation\" [ref=e30] [level=2]:\n        - text: Basic Implementation\n        - link \"Direct link to Basic Implementation\" [ref=e31]:\n          - /url: \"#basic-implementation\"\n          - text: \"#\"\n      - tablist:\n        - tab \"Puppeteer\" [ref=e32] [selected]\n        - tab \"Playwright\" [ref=e33]\n      - tabpanel:\n        - code: \"import puppeteer from 'puppeteer-core'; const browser = await puppeteer.connect({ browserWSEndpoint: 'wss://production-sfo.browserless.io?token=YOUR_API_TOKEN_HERE', }); const page = await browser.newPage(); await page.goto('https://practicetestautomation.com/practice-test-login/'); const cdp = await page.createCDPSession(); const { liveURL } = await cdp.send('Browserless.liveURL'); console.log('Share this URL:', liveURL); // Wait for the user to complete their tasks await new Promise((r) => cdp.on('Browserless.liveComplete', r)); // Continue automation... await browser.close();\"\n        - button \"Copy code to clipboard\" [ref=e34]\n      - heading \"Close LiveURL ProgramaticallyDirect link to Close LiveURL Programatically\" [ref=e35] [level=2]:\n        - text: Close LiveURL Programatically\n        - link \"Direct link to Close LiveURL Programatically\" [ref=e36]:\n          - /url: \"#close-liveurl-programatically\"\n          - text: \"#\"\n      - paragraph: This script detects whether the user closed the LiveURL tab manually or if a specific selector appeared on the page, and then programmatically closes the LiveURL session.\n      - tablist:\n        - tab \"Puppeteer\" [ref=e37] [nth=1] [selected]\n        - tab \"Playwright\" [ref=e38] [nth=1]\n      - tabpanel:\n        - code: \"import puppeteer from \\\"puppeteer-core\\\"; const browser = await puppeteer.connect({ browserWSEndpoint: `wss://production-sfo.browserless.io?token=YOUR_API_TOKEN_HERE`, }); const page = await browser.newPage(); await page.goto(\\\"https://practicetestautomation.com/practice-test-login/\\\"); const cdp = await page.createCDPSession(); const { liveURL, liveURLId } = await cdp.send(\\\"Browserless.liveURL\\\", { timeout: 300000, }); console.log(\\\"Share this URL:\\\", liveURL); // Close when user finishes manually OR login succeeds const result = await Promise.race([ new Promise((r) => cdp.on(\\\"Browserless.liveComplete\\\", () => r(\\\"user_closed\\\"))), page.waitForSelector(\\\"h1.post-title\\\", { timeout: 0 }).then(async () => { await cdp.send(\\\"Browserless.closeLiveURL\\\", { liveURLId }); return \\\"login_detected\\\"; }), ]); console.log(`LiveURL closed via: ${result}`); await browser.close();\"\n        - button \"Copy code to clipboard\" [ref=e39] [nth=1]\n      - heading \"End-User AuthenticationDirect link to End-User Authentication\" [ref=e40] [level=2]:\n        - text: End-User Authentication\n        - link \"Direct link to End-User Authentication\" [ref=e41]:\n          - /url: \"#end-user-authentication\"\n          - text: \"#\"\n      - paragraph:\n        - text: LiveURL links authenticate using a short-lived\n        - code: \"?i=<id>\"\n        - text: parameter that is unique to the session. This ID expires automatically after the LiveURL timeout elapses or when\n        - code: Browserless.closeLiveURL\n        - text: is called. LiveURL paths do not require your API token. Do not embed your token in LiveURL links shared with end users.\n      - heading \"Network Endpoints & VPN/Proxy TipsDirect link to Network Endpoints & VPN/Proxy Tips\" [ref=e42] [level=2]:\n        - text: Network Endpoints & VPN/Proxy Tips\n        - link \"Direct link to Network Endpoints & VPN/Proxy Tips\" [ref=e43]:\n          - /url: \"#network-endpoints--vpnproxy-tips\"\n          - text: \"#\"\n      - paragraph: \"The LiveURL page loads over HTTPS and then upgrades a same-origin WebSocket to stream frames and input. When diagnosing corporate firewalls, VPNs, or upstream proxies, both of the URLs below must be reachable from the end user's browser:\"\n      - table:\n        - rowgroup:\n          - row \"Surface URL pattern Protocol\":\n            - columnheader \"Surface\" [ref=e44]\n            - columnheader \"URL pattern\" [ref=e45]\n            - columnheader \"Protocol\" [ref=e46]\n        - rowgroup:\n          - row \"LiveURL page https://<your-browserless-host>/live/index.html?i=<id> HTTPS\":\n            - cell \"LiveURL page\" [ref=e47]\n            - cell \"https://<your-browserless-host>/live/index.html?i=<id>\" [ref=e48]:\n              - code: https://<your-browserless-host>/live/index.html?i=<id>\n            - cell \"HTTPS\" [ref=e49]\n          - row \"LiveURL stream wss://<your-browserless-host>/live/<id> WebSocket (WSS, TLS)\":\n            - cell \"LiveURL stream\" [ref=e50]\n            - cell \"wss://<your-browserless-host>/live/<id>\" [ref=e51]:\n              - code: wss://<your-browserless-host>/live/<id>\n            - cell \"WebSocket (WSS, TLS)\" [ref=e52]\n      - paragraph:\n        - text: For the Browserless-managed fleet,\n        - code: <your-browserless-host>\n        - text: resolves to\n        - code: production-sfo.browserless.io\n        - text: \",\"\n        - code: production-lon.browserless.io\n        - text: \", or\"\n        - code: production-ams.browserless.io\n        - text: depending on the region you connected to. Self-hosted Enterprise deployments use the same\n        - code: /live/*\n        - text: paths on whatever host they are deployed to.\n      - paragraph:\n        - text: If end users report an intermittent\n        - code: Couldn't establish a secure connection to the server.\n        - text: \"error on the LiveURL page:\"\n      - list:\n        - listitem:\n          - strong:\n            - text: Allowlist WebSockets to\n            - code: /live/*\n          - text: \", not just HTTPS. Some VPNs and TLS-inspecting proxies pass HTTPS traffic but terminate WebSocket upgrades, which produces exactly this error.\"\n        - listitem:\n          - strong: Some VPN exit nodes interfere with specific regions.\n          - text: Switching VPN node/region \u2014 or routing LiveURL traffic directly \u2014 usually resolves it when the failure is tied to a particular upstream proxy.\n        - listitem:\n          - strong: The server sends WebSocket pings every 15s\n          - text: to keep the connection alive through idle-timeout-sensitive middleboxes. The LiveURL page also retries the initial WebSocket handshake up to 4 times with short backoff before showing a terminal error, so transient interference generally recovers without a refresh.\n        - listitem:\n          - strong: Prefer a stable region close to the end user\n          - text: (\n          - code: production-sfo\n          - text: \",\"\n          - code: production-lon\n          - text: \",\"\n          - code: production-ams\n          - text: ) for the underlying Browserless connection. The LiveURL WSS runs on the same host, so a closer region reduces the number of hops where VPN/proxy interference can occur.\n      - heading \"Next StepsDirect link to Next Steps\" [ref=e53] [level=2]:\n        - text: Next Steps\n        - link \"Direct link to Next Steps\" [ref=e54]:\n          - /url: \"#next-steps\"\n          - text: \"#\"\n      - link \"Advanced Hybrid Automation Configurations Configure stream quality, viewport control, event handling, and programmatic session management\" [ref=e55]:\n        - /url: /baas/advanced-configurations/hybrid-automation-configurations\n        - heading \"Advanced Hybrid Automation Configurations\" [ref=e56] [level=3]\n        - paragraph: Configure stream quality, viewport control, event handling, and programmatic session management\n      - link \"Screen Recording Capture browser sessions as WebM video files\" [ref=e57]:\n        - /url: /baas/features/screen-recording\n        - heading \"Screen Recording\" [ref=e58] [level=3]\n        - paragraph: Capture browser sessions as WebM video files\n      - link \"Session Replay Record DOM-based sessions viewable in your dashboard\" [ref=e59]:\n        - /url: /baas/features/session-replay\n        - heading \"Session Replay\" [ref=e60] [level=3]\n        - paragraph: Record DOM-based sessions viewable in your dashboard\n    - navigation \"Docs pages\" [ref=e61]:\n      - link \"Previous \u00ab User Agent Masking\" [ref=e62]:\n        - /url: /baas/bot-detection/user-agent-masking\n      - link \"Next Live Debugger \u00bb\" [ref=e63]:\n        - /url: /baas/interactive-browser-sessions/live-debugger\n  - contentinfo:\n    - text: Docs\n    - list:\n      - listitem:\n        - link \"Quickstart\" [ref=e64]:\n          - /url: /overview/comparison\n      - listitem:\n        - link \"REST APIs\" [ref=e65]:\n          - /url: /rest-apis/intro\n      - listitem:\n        - link \"Utility Functions\" [ref=e66]:\n          - /url: /enterprise/utility-functions/intro\n      - listitem:\n        - link \"Docker\" [ref=e67]:\n          - /url: /enterprise/docker/enterprise-image\n      - listitem:\n        - link \"API Reference\" [ref=e68]:\n          - /url: /open-api\n    - text: Community\n    - list:\n      - listitem:\n        - link \"GitHub(opens in new tab)\" [ref=e69]:\n          - /url: https://github.com/browserless\n          - text: GitHub\n          - img \"(opens in new tab)\"\n      - listitem:\n        - link \"Twitter(opens in new tab)\" [ref=e70]:\n          - /url: https://twitter.com/browserless\n          - text: Twitter\n          - img \"(opens in new tab)\"\n      - listitem:\n        - link \"LinkedIn(opens in new tab)\" [ref=e71]:\n          - /url: https://www.linkedin.com/company/browserless\n          - text: LinkedIn\n          - img \"(opens in new tab)\"\n    - text: More\n    - list:\n      - listitem:\n        - link \"Blog\" [ref=e72]:\n          - /url: https://www.browserless.io/blog/\n      - listitem:\n        - link \"Status Page(opens in new tab)\" [ref=e73]:\n          - /url: https://status.browserless.io/\n          - text: Status Page\n          - img \"(opens in new tab)\"\n    - text: Copyright \u00a9 2026. Built with \u2665 by the team @ Browserless.io.",
+    "refs": {
+      "e1": {
+        "role": "region",
+        "name": "Skip to main content"
+      },
+      "e2": {
+        "role": "link",
+        "name": "Skip to main content"
+      },
+      "e3": {
+        "role": "navigation",
+        "name": "Main"
+      },
+      "e4": {
+        "role": "button",
+        "name": "Toggle navigation bar"
+      },
+      "e5": {
+        "role": "link",
+        "name": "Browserless.io logo Browserless.io"
+      },
+      "e6": {
+        "role": "button",
+        "name": "Toggle search"
+      },
+      "e7": {
+        "role": "button",
+        "name": "Ask AI"
+      },
+      "e8": {
+        "role": "navigation",
+        "name": "Breadcrumbs"
+      },
+      "e9": {
+        "role": "link",
+        "name": "Home page"
+      },
+      "e10": {
+        "role": "button",
+        "name": "Open in AI Assistant"
+      },
+      "e11": {
+        "role": "button",
+        "name": "On this page"
+      },
+      "e12": {
+        "role": "heading",
+        "name": "Hybrid Automation"
+      },
+      "e13": {
+        "role": "heading",
+        "name": "How It WorksDirect link to How It Works"
+      },
+      "e14": {
+        "role": "link",
+        "name": "Direct link to How It Works"
+      },
+      "e15": {
+        "role": "link",
+        "name": "Advanced Hybrid Automation Configurations"
+      },
+      "e16": {
+        "role": "columnheader",
+        "name": "Behavior"
+      },
+      "e17": {
+        "role": "columnheader",
+        "name": "Default"
+      },
+      "e18": {
+        "role": "columnheader",
+        "name": "Override"
+      },
+      "e19": {
+        "role": "cell",
+        "name": "Viewport"
+      },
+      "e20": {
+        "role": "cell",
+        "name": "Resizes to match the end user's screen"
+      },
+      "e21": {
+        "role": "cell",
+        "name": "Interaction"
+      },
+      "e22": {
+        "role": "cell",
+        "name": "Click, type, scroll, touch, and tap enabled"
+      },
+      "e23": {
+        "role": "cell",
+        "name": "Stream quality"
+      },
+      "e24": {
+        "role": "cell",
+        "name": "Full quality compressed video"
+      },
+      "e25": {
+        "role": "cell",
+        "name": "Tab scope"
+      },
+      "e26": {
+        "role": "cell",
+        "name": "Only the page used to create the URL"
+      },
+      "e27": {
+        "role": "cell",
+        "name": "Events"
+      },
+      "e28": {
+        "role": "cell",
+        "name": "None"
+      },
+      "e29": {
+        "role": "cell",
+        "name": "Listen for Browserless.liveComplete and Browserless.captchaFound"
+      },
+      "e30": {
+        "role": "heading",
+        "name": "Basic ImplementationDirect link to Basic Implementation"
+      },
+      "e31": {
+        "role": "link",
+        "name": "Direct link to Basic Implementation"
+      },
+      "e32": {
+        "role": "tab",
+        "name": "Puppeteer",
+        "nth": 0
+      },
+      "e33": {
+        "role": "tab",
+        "name": "Playwright",
+        "nth": 0
+      },
+      "e34": {
+        "role": "button",
+        "name": "Copy code to clipboard",
+        "nth": 0
+      },
+      "e35": {
+        "role": "heading",
+        "name": "Close LiveURL ProgramaticallyDirect link to Close LiveURL Programatically"
+      },
+      "e36": {
+        "role": "link",
+        "name": "Direct link to Close LiveURL Programatically"
+      },
+      "e37": {
+        "role": "tab",
+        "name": "Puppeteer",
+        "nth": 1
+      },
+      "e38": {
+        "role": "tab",
+        "name": "Playwright",
+        "nth": 1
+      },
+      "e39": {
+        "role": "button",
+        "name": "Copy code to clipboard",
+        "nth": 1
+      },
+      "e40": {
+        "role": "heading",
+        "name": "End-User AuthenticationDirect link to End-User Authentication"
+      },
+      "e41": {
+        "role": "link",
+        "name": "Direct link to End-User Authentication"
+      },
+      "e42": {
+        "role": "heading",
+        "name": "Network Endpoints & VPN/Proxy TipsDirect link to Network Endpoints & VPN/Proxy Tips"
+      },
+      "e43": {
+        "role": "link",
+        "name": "Direct link to Network Endpoints & VPN/Proxy Tips"
+      },
+      "e44": {
+        "role": "columnheader",
+        "name": "Surface"
+      },
+      "e45": {
+        "role": "columnheader",
+        "name": "URL pattern"
+      },
+      "e46": {
+        "role": "columnheader",
+        "name": "Protocol"
+      },
+      "e47": {
+        "role": "cell",
+        "name": "LiveURL page"
+      },
+      "e48": {
+        "role": "cell",
+        "name": "https://<your-browserless-host>/live/index.html?i=<id>"
+      },
+      "e49": {
+        "role": "cell",
+        "name": "HTTPS"
+      },
+      "e50": {
+        "role": "cell",
+        "name": "LiveURL stream"
+      },
+      "e51": {
+        "role": "cell",
+        "name": "wss://<your-browserless-host>/live/<id>"
+      },
+      "e52": {
+        "role": "cell",
+        "name": "WebSocket (WSS, TLS)"
+      },
+      "e53": {
+        "role": "heading",
+        "name": "Next StepsDirect link to Next Steps"
+      },
+      "e54": {
+        "role": "link",
+        "name": "Direct link to Next Steps"
+      },
+      "e55": {
+        "role": "link",
+        "name": "Advanced Hybrid Automation Configurations Configure stream quality, viewport control, event handling, and programmatic session management"
+      },
+      "e56": {
+        "role": "heading",
+        "name": "Advanced Hybrid Automation Configurations"
+      },
+      "e57": {
+        "role": "link",
+        "name": "Screen Recording Capture browser sessions as WebM video files"
+      },
+      "e58": {
+        "role": "heading",
+        "name": "Screen Recording"
+      },
+      "e59": {
+        "role": "link",
+        "name": "Session Replay Record DOM-based sessions viewable in your dashboard"
+      },
+      "e60": {
+        "role": "heading",
+        "name": "Session Replay"
+      },
+      "e61": {
+        "role": "navigation",
+        "name": "Docs pages"
+      },
+      "e62": {
+        "role": "link",
+        "name": "Previous \u00ab User Agent Masking"
+      },
+      "e63": {
+        "role": "link",
+        "name": "Next Live Debugger \u00bb"
+      },
+      "e64": {
+        "role": "link",
+        "name": "Quickstart"
+      },
+      "e65": {
+        "role": "link",
+        "name": "REST APIs"
+      },
+      "e66": {
+        "role": "link",
+        "name": "Utility Functions"
+      },
+      "e67": {
+        "role": "link",
+        "name": "Docker"
+      },
+      "e68": {
+        "role": "link",
+        "name": "API Reference"
+      },
+      "e69": {
+        "role": "link",
+        "name": "GitHub(opens in new tab)"
+      },
+      "e70": {
+        "role": "link",
+        "name": "Twitter(opens in new tab)"
+      },
+      "e71": {
+        "role": "link",
+        "name": "LinkedIn(opens in new tab)"
+      },
+      "e72": {
+        "role": "link",
+        "name": "Blog"
+      },
+      "e73": {
+        "role": "link",
+        "name": "Status Page(opens in new tab)"
+      }
+    },
+    "stats": {
+      "lines": 254,
+      "chars": 14468,
+      "refs": 73,
+      "interactive": 36
+    }
+  },
+  "humanInstructions": [
+    "Review the application/form in the browser session.",
+    "Complete any CAPTCHA/hCaptcha/2FA manually. Do not use CAPTCHA bypass services.",
+    "Do not submit unless you intend final submission.",
+    "Reply to Ubi with: submitted, not submitted, needs edits, or blocked, plus notes."
+  ],
+  "nextAutomationStep": "After human reply, update job_application_status.md and relevant draft/status files."
+}

@@ -1,0 +1,11 @@
+{
+  "lane": "job_application_pipeline",
+  "owner": "Ubi",
+  "approvalRequiredBeforeSubmit": true,
+  "captchaBypassAllowed": false,
+  "targetRoles": ["QA Analyst", "QA Engineer", "Software QA Engineer", "SDET-adjacent", "Junior Developer"],
+  "targetLocation": "Denver/hybrid/local or Remote US",
+  "salaryTarget": "$65k+ preferred $70k+",
+  "defaultDemographicsAnswer": "Prefer not to say",
+  "states": ["source", "fit_check", "draft", "pre_submit_fill", "waiting_for_adriel", "submitted", "skipped", "follow_up"]
+}

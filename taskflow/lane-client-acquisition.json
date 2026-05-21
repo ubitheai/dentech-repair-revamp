@@ -1,0 +1,8 @@
+{
+  "lane": "sp_tech_repair_client_acquisition",
+  "owner": "Ubi",
+  "market": "St. Petersburg / Tampa Bay Florida web clients",
+  "operatingModel": "Remote web + tech support from Denver",
+  "inPersonPartner": "Tampa Bay Computer Repair",
+  "states": ["prospect", "qualified", "draft_outreach", "waiting_for_approval_or_reply", "follow_up", "closed_won", "closed_lost"]
+}

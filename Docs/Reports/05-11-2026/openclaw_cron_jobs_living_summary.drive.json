@@ -1,0 +1,8 @@
+{
+  "driveFileId": "1QOensz1C3oOcWmzFBUQkuQ-wc7D-dXWX1F_TSD-HZII",
+  "url": "https://docs.google.com/document/d/1QOensz1C3oOcWmzFBUQkuQ-wc7D-dXWX1F_TSD-HZII/edit?usp=drivesdk",
+  "title": "OpenClaw Cron Jobs Plain-English Living Summary",
+  "localSource": "/home/node/.openclaw/workspace/docs/reports/05-11-2026/openclaw_cron_jobs_living_summary.md",
+  "updateScript": "/home/node/.openclaw/workspace/scripts/manual/update_cron_living_doc.py",
+  "note": "Replacement Google Doc created 2026-05-06 after cron/helper changes because gog cannot replace Google Docs-native file content."
+}

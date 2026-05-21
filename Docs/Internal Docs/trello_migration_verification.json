@@ -1,0 +1,22 @@
+{
+  "at": "2026-05-05T13:20:28.068Z",
+  "localCards": 26,
+  "manifestCards": 26,
+  "trelloMigratedCards": 26,
+  "missing": [],
+  "mismatches": [],
+  "expectedCounts": {
+    "Done": 6,
+    "Due Today": 9,
+    "Waiting for Adriel": 3,
+    "Blocked": 5,
+    "Scheduled": 3
+  },
+  "migratedCounts": {
+    "Scheduled": 3,
+    "Due Today": 9,
+    "Waiting for Adriel": 3,
+    "Blocked": 5,
+    "Done": 6
+  }
+}

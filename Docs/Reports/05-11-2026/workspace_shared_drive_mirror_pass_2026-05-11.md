@@ -1,0 +1,123 @@
+# Workspace cleanup shared-drive mirror pass — 2026-05-11
+
+Source of truth checked: shared Drive root folders are `Internal Docs`, `Job Applications`, `Reports and Research`, `Personal Admin`, `Projects`, and `Exports and Backups`.
+
+This pass created local `Docs/<shared-drive-folder>/` folders and moved only untracked, clear document/export artifacts from workspace root. Git-tracked root files were not moved. Active scripts/projects were left in place for separate reference-checked passes.
+
+## Docs
+- `Docs/Exports and Backups/playwright_smoke.png`
+- `Docs/Exports and Backups/trello_accept_final.png`
+- `Docs/Exports and Backups/trello_accept_page.png`
+- `Docs/Exports and Backups/trello_after_accept.png`
+- `Docs/Exports and Backups/versapay_latest_pre_submit_bottom_20260509.png`
+- `Docs/Exports and Backups/versapay_latest_pre_submit_top_20260509.png`
+- `Docs/Exports and Backups/versapay_pre_submit_bottom.png`
+- `Docs/Exports and Backups/versapay_pre_submit_top.png`
+- `Docs/Exports and Backups/whatsapp_login_capture.txt`
+- `Docs/Exports and Backups/whatsapp_login_live.txt`
+- `Docs/Exports and Backups/whatsapp_qr.png`
+- `Docs/Exports and Backups/whatsapp_qr.svg`
+- `Docs/Exports and Backups/whatsapp_qr.txt`
+- `Docs/Exports and Backups/whatsapp_qr_latest.png`
+- `Docs/Exports and Backups/whatsapp_qr_latest.txt`
+- `Docs/Internal Docs/agent_best_practices.md`
+- `Docs/Internal Docs/openclaw_helper_registry.drive.json`
+- `Docs/Internal Docs/openclaw_helper_registry.md`
+- `Docs/Internal Docs/repo_maintenance_agent_master_2026-05-06.drive.json`
+- `Docs/Internal Docs/repo_maintenance_agent_master_2026-05-06.md`
+- `Docs/Internal Docs/repo_maintenance_agent_scope_rules_2026-05-06.md`
+- `Docs/Internal Docs/repo_maintenance_nightly_agent_prompt.md`
+- `Docs/Internal Docs/trello_calendar_workflow.md`
+- `Docs/Internal Docs/trello_migration_manifest.json`
+- `Docs/Internal Docs/trello_migration_verification.json`
+- `Docs/Internal Docs/ubi_master_folder_readme_2026-05-10.md`
+- `Docs/Internal Docs/ubi_shared_docs_2026-05-06.drive.json`
+- `Docs/Internal Docs/unblock_api_access_checklist.md`
+- `Docs/Job Applications/adriel_qa_resume_draft.md`
+- `Docs/Job Applications/adriel_qa_resume_draft_v2.md`
+- `Docs/Job Applications/adriel_qa_resume_v3_versapay_2026-05-09.drive.json`
+- `Docs/Job Applications/adriel_qa_resume_v3_versapay_2026-05-09.md`
+- `Docs/Job Applications/application_followup_2026-05-08.md`
+- `Docs/Job Applications/application_review_packet_001.md`
+- `Docs/Job Applications/job_application_autonomy_plan.md`
+- `Docs/Job Applications/job_applications_tracker_2026-05-09.csv`
+- `Docs/Job Applications/job_applications_tracker_2026-05-09.drive.json`
+- `Docs/Job Applications/reveal_technology_qa_engineer_application_draft.md`
+- `Docs/Job Applications/termgrid_manual_qa_engineer_application_draft.md`
+- `Docs/Job Applications/versapay_qa_engineer_application_draft.md`
+- `Docs/Job Applications/vertafore_software_engineer_i_application_draft.md`
+- `Docs/Personal Admin/adriel_routine_v1.md`
+- `Docs/Personal Admin/cabin_links_email_2026-05-06.txt`
+- `Docs/Personal Admin/drive_access_test_sheet_2026-05-06.csv`
+- `Docs/Personal Admin/drive_time_expectation_test_2026-05-06.md`
+- `Docs/Personal Admin/hours_worked.csv`
+- `Docs/Personal Admin/hours_worked_sheet_export_verify.csv`
+- `Docs/Personal Admin/next_week_routine_events.json`
+- `Docs/Personal Admin/tn_vacation_activity_plan_2026-07.md`
+- `Docs/Personal Admin/toilet_repair_quick_checklist.md`
+- `Docs/Projects/marcos_AGENTS_draft.md`
+- `Docs/Projects/openclaw_101_marcos_drive_share_2026-05-09.jsonl`
+- `Docs/Projects/openclaw_101_marcos_drive_upload_2026-05-09.jsonl`
+- `Docs/Projects/openclaw_101_reddit_source_paste_2026-05-09.md`
+- `Docs/Projects/plex_media_stack_windows_agent_plan.md`
+- `Docs/Projects/radicale_android_setup_instructions_2026-05-08.md`
+- `Docs/Projects/radicale_cursor_prompt_2026-05-08.md`
+- `Docs/Projects/radicale_public_exposure_gate_2026-05-08.md`
+
+## docs/reports
+- `docs/reports/05-05-2026/calendar_trello_reconciliation_2026-05-05.md`
+- `docs/reports/05-06-2026/calendar_issues_investigation_2026-05-06.md`
+- `docs/reports/05-06-2026/calendar_priority_audit_2026-05-06.md`
+- `docs/reports/05-06-2026/google_oauth_invalid_grant_research_2026-05-06.md`
+- `docs/reports/05-06-2026/hours_worked_sheet_migration_2026-05-06.json`
+- `docs/reports/05-06-2026/may6_calendar_conflict_fix_2026-05-06.md`
+- `docs/reports/05-06-2026/repo_maintenance_best_practices_audit_2026-05-06.md`
+- `docs/reports/05-06-2026/repo_maintenance_check_output_2026-05-06.txt`
+- `docs/reports/05-06-2026/repo_maintenance_implementation_progress_2026-05-06.md`
+- `docs/reports/05-06-2026/repo_maintenance_inventory_initial_2026-05-06.md`
+- `docs/reports/05-06-2026/repo_maintenance_security_audit_2026-05-06.md`
+- `docs/reports/05-06-2026/restart_authorization_audit_2026-05-06.md`
+- `docs/reports/05-06-2026/trello_completion_audit_2026-05-06.json`
+- `docs/reports/05-06-2026/trello_drive_doc_audit_2026-05-06.md`
+- `docs/reports/05-07-2026/gmail_account_alternatives_research_2026-05-07.md`
+- `docs/reports/05-07-2026/google_calendar_access_brittleness_rca_2026-05-07.md`
+- `docs/reports/05-07-2026/google_calendar_oauth_disabled_client_rca_2026-05-07.md`
+- `docs/reports/05-07-2026/google_photos_backup_research_2026-05-07.md`
+- `docs/reports/05-07-2026/ubi_backup_runbook_restore_checklist_2026-05-07.md`
+- `docs/reports/05-07-2026/ubi_backup_scope_inventory_2026-05-07.md`
+- `docs/reports/05-08-2026/calendar_alt_research_comment_20260508.txt`
+- `docs/reports/05-08-2026/calendar_alternatives_cost_analysis_2026-05-08.md`
+- `docs/reports/05-08-2026/calendar_api_cost_analysis_2026-05-08.md`
+- `docs/reports/05-08-2026/calendar_service_alternatives_research_2026-05-08.md`
+- `docs/reports/05-08-2026/easy_calendar_api_shortlist_2026-05-08.md`
+- `docs/reports/05-08-2026/free_calendar_api_options_2026-05-08.md`
+- `docs/reports/05-08-2026/google_restore_followup_2026-05-08.md`
+- `docs/reports/05-08-2026/marcos_parent_comment_rca_2026-05-08.md`
+- `docs/reports/05-08-2026/marcos_playwright_reddit_report_prompt_2026-05-08.md`
+- `docs/reports/05-08-2026/marcos_playwright_reddit_report_spawn_2026-05-08.json`
+- `docs/reports/05-08-2026/radicale_calendar_investigation_2026-05-08.md`
+- `docs/reports/05-08-2026/radicale_poc_status_2026-05-08.md`
+- `docs/reports/05-08-2026/radicale_public_https_cal_sonofwolf_status_2026-05-08.md`
+- `docs/reports/05-08-2026/radicale_public_https_status_2026-05-08.md`
+- `docs/reports/05-08-2026/teamup_calendar_evaluation_2026-05-08.md`
+- `docs/reports/05-10-2026/jira_pivot_feasibility_2026-05-10.md`
+- `docs/reports/05-10-2026/trello_field_display_alternatives_2026-05-10.md`
+- `docs/reports/05-11-2026/digitalocean_backup_findings.md`
+- `docs/reports/05-11-2026/hours_worked_summary.md`
+- `docs/reports/05-11-2026/job_application_status.md`
+- `docs/reports/05-11-2026/job_search_shortlist.md`
+- `docs/reports/05-11-2026/morning_todo_status.md`
+- `docs/reports/05-11-2026/openclaw_cron_jobs_living_summary.drive.json`
+- `docs/reports/05-11-2026/openclaw_cron_jobs_living_summary.md`
+- `docs/reports/05-11-2026/playwright_capability_report.md`
+- `docs/reports/05-11-2026/plex_media_manager_investigation.md`
+- `docs/reports/05-11-2026/plex_orchestrator_investigation.md`
+- `docs/reports/05-11-2026/setup_status_ubi_tools.md`
+- `docs/reports/05-11-2026/trello_bridge_scripts_inventory_2026-05-11.drive.json`
+- `docs/reports/05-11-2026/trello_bridge_scripts_inventory_2026-05-11.md`
+- `docs/reports/05-11-2026/trello_bridge_scripts_inventory_2026-05-11.share.json`
+- `docs/reports/05-11-2026/workspace_reports_pass_manifest_2026-05-11.json`
+- `docs/reports/05-11-2026/workspace_rewrite_audit_2026-05-11.md`
+- `docs/reports/05-11-2026/workspace_root_cleanup_manifest_2026-05-11.md`
+- `docs/reports/07-23-2026/gatlinburg_cabin_shortlist_2026-07-23.md`
+- `docs/reports/07-23-2026/knoxville_cabin_shortlist_2026-07-23.md`

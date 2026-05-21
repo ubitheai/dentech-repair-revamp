@@ -1,0 +1,1584 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-13T03:09:19.370Z",
+  "entries": {
+    "memory:memory/2026-05-07.md:4:5": {
+      "key": "memory:memory/2026-05-07.md:4:5",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-07.md:8:8": {
+      "key": "memory:memory/2026-05-07.md:8:8",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-07.md:11:11": {
+      "key": "memory:memory/2026-05-07.md:11:11",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:2:5": {
+      "key": "memory:memory/2026-05-06.md:2:5",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:6:6": {
+      "key": "memory:memory/2026-05-06.md:6:6",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:9:12": {
+      "key": "memory:memory/2026-05-06.md:9:12",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:15:18": {
+      "key": "memory:memory/2026-05-06.md:15:18",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:19:19": {
+      "key": "memory:memory/2026-05-06.md:19:19",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:22:25": {
+      "key": "memory:memory/2026-05-06.md:22:25",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:28:29": {
+      "key": "memory:memory/2026-05-06.md:28:29",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:32:33": {
+      "key": "memory:memory/2026-05-06.md:32:33",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:36:39": {
+      "key": "memory:memory/2026-05-06.md:36:39",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:42:45": {
+      "key": "memory:memory/2026-05-06.md:42:45",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:46:46": {
+      "key": "memory:memory/2026-05-06.md:46:46",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:49:50": {
+      "key": "memory:memory/2026-05-06.md:49:50",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:53:55": {
+      "key": "memory:memory/2026-05-06.md:53:55",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:58:60": {
+      "key": "memory:memory/2026-05-06.md:58:60",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:63:65": {
+      "key": "memory:memory/2026-05-06.md:63:65",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:68:70": {
+      "key": "memory:memory/2026-05-06.md:68:70",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:73:76": {
+      "key": "memory:memory/2026-05-06.md:73:76",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:79:81": {
+      "key": "memory:memory/2026-05-06.md:79:81",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:84:86": {
+      "key": "memory:memory/2026-05-06.md:84:86",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:89:89": {
+      "key": "memory:memory/2026-05-06.md:89:89",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:92:93": {
+      "key": "memory:memory/2026-05-06.md:92:93",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:96:98": {
+      "key": "memory:memory/2026-05-06.md:96:98",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:101:103": {
+      "key": "memory:memory/2026-05-06.md:101:103",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:106:108": {
+      "key": "memory:memory/2026-05-06.md:106:108",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:111:114": {
+      "key": "memory:memory/2026-05-06.md:111:114",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:115:117": {
+      "key": "memory:memory/2026-05-06.md:115:117",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:120:122": {
+      "key": "memory:memory/2026-05-06.md:120:122",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:125:128": {
+      "key": "memory:memory/2026-05-06.md:125:128",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:129:129": {
+      "key": "memory:memory/2026-05-06.md:129:129",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:132:132": {
+      "key": "memory:memory/2026-05-06.md:132:132",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:135:138": {
+      "key": "memory:memory/2026-05-06.md:135:138",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:139:139": {
+      "key": "memory:memory/2026-05-06.md:139:139",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:142:142": {
+      "key": "memory:memory/2026-05-06.md:142:142",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:145:145": {
+      "key": "memory:memory/2026-05-06.md:145:145",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-05.md:3:6": {
+      "key": "memory:memory/2026-05-05.md:3:6",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-05.md:7:7": {
+      "key": "memory:memory/2026-05-05.md:7:7",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-05.md:10:13": {
+      "key": "memory:memory/2026-05-05.md:10:13",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-05.md:14:17": {
+      "key": "memory:memory/2026-05-05.md:14:17",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-05.md:18:18": {
+      "key": "memory:memory/2026-05-05.md:18:18",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-05.md:21:24": {
+      "key": "memory:memory/2026-05-05.md:21:24",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-05.md:25:28": {
+      "key": "memory:memory/2026-05-05.md:25:28",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:1:1": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:1:1",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:2:2": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:2:2",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:3:3": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:3:3",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:7:7": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:7:7",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:8:8": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:8:8",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:9:9": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:9:9",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:10:10": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:10:10",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:11:11": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:11:11",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:12:12": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:12:12",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:13:13": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:13:13",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:15:15": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:15:15",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:17:17": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:17:17",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:18:18": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:18:18",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:26:26": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:26:26",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:27:27": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:27:27",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:28:28": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:28:28",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:36:36": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:36:36",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-05.txt:42:42": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-05.txt:42:42",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-06.txt:1:1": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-06.txt:1:1",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-06.txt:2:2": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-06.txt:2:2",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-06.txt:3:3": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-06.txt:3:3",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-06.txt:5:5": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-06.txt:5:5",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-06.txt:13:13": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-06.txt:13:13",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-06.txt:14:14": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-06.txt:14:14",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-06.md:29:34": {
+      "key": "memory:memory/2026-05-06.md:29:34",
+      "lightHits": 0,
+      "remHits": 3,
+      "lastRemAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/2026-05-04.md:59:63": {
+      "key": "memory:memory/2026-05-04.md:59:63",
+      "lightHits": 0,
+      "remHits": 1,
+      "lastRemAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-04.md:56:60": {
+      "key": "memory:memory/2026-05-04.md:56:60",
+      "lightHits": 0,
+      "remHits": 1,
+      "lastRemAt": "2026-05-07T03:02:20.678Z"
+    },
+    "memory:memory/2026-05-08.md:67:70": {
+      "key": "memory:memory/2026-05-08.md:67:70",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-09.md:2:3": {
+      "key": "memory:memory/2026-05-09.md:2:3",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:2:5": {
+      "key": "memory:memory/2026-05-08.md:2:5",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:6:6": {
+      "key": "memory:memory/2026-05-08.md:6:6",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:15:18": {
+      "key": "memory:memory/2026-05-08.md:15:18",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:19:22": {
+      "key": "memory:memory/2026-05-08.md:19:22",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:27:27": {
+      "key": "memory:memory/2026-05-08.md:27:27",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:30:33": {
+      "key": "memory:memory/2026-05-08.md:30:33",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:34:36": {
+      "key": "memory:memory/2026-05-08.md:34:36",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:39:41": {
+      "key": "memory:memory/2026-05-08.md:39:41",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:44:44": {
+      "key": "memory:memory/2026-05-08.md:44:44",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:91:93": {
+      "key": "memory:memory/2026-05-08.md:91:93",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:96:96": {
+      "key": "memory:memory/2026-05-08.md:96:96",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:99:99": {
+      "key": "memory:memory/2026-05-08.md:99:99",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:102:103": {
+      "key": "memory:memory/2026-05-08.md:102:103",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:106:106": {
+      "key": "memory:memory/2026-05-08.md:106:106",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:109:109": {
+      "key": "memory:memory/2026-05-08.md:109:109",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:112:112": {
+      "key": "memory:memory/2026-05-08.md:112:112",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:115:115": {
+      "key": "memory:memory/2026-05-08.md:115:115",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:118:118": {
+      "key": "memory:memory/2026-05-08.md:118:118",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:121:121": {
+      "key": "memory:memory/2026-05-08.md:121:121",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:124:124": {
+      "key": "memory:memory/2026-05-08.md:124:124",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:127:128": {
+      "key": "memory:memory/2026-05-08.md:127:128",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:131:132": {
+      "key": "memory:memory/2026-05-08.md:131:132",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:135:138": {
+      "key": "memory:memory/2026-05-08.md:135:138",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:139:139": {
+      "key": "memory:memory/2026-05-08.md:139:139",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:142:145": {
+      "key": "memory:memory/2026-05-08.md:142:145",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:146:146": {
+      "key": "memory:memory/2026-05-08.md:146:146",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:149:149": {
+      "key": "memory:memory/2026-05-08.md:149:149",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:152:153": {
+      "key": "memory:memory/2026-05-08.md:152:153",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:156:156": {
+      "key": "memory:memory/2026-05-08.md:156:156",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-08.md:159:160": {
+      "key": "memory:memory/2026-05-08.md:159:160",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:3:6": {
+      "key": "memory:memory/2026-05-07.md:3:6",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:9:12": {
+      "key": "memory:memory/2026-05-07.md:9:12",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:15:18": {
+      "key": "memory:memory/2026-05-07.md:15:18",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:21:24": {
+      "key": "memory:memory/2026-05-07.md:21:24",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:27:29": {
+      "key": "memory:memory/2026-05-07.md:27:29",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:32:34": {
+      "key": "memory:memory/2026-05-07.md:32:34",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:37:39": {
+      "key": "memory:memory/2026-05-07.md:37:39",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:42:44": {
+      "key": "memory:memory/2026-05-07.md:42:44",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:47:49": {
+      "key": "memory:memory/2026-05-07.md:47:49",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:52:53": {
+      "key": "memory:memory/2026-05-07.md:52:53",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:56:58": {
+      "key": "memory:memory/2026-05-07.md:56:58",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:61:63": {
+      "key": "memory:memory/2026-05-07.md:61:63",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:66:69": {
+      "key": "memory:memory/2026-05-07.md:66:69",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:72:75": {
+      "key": "memory:memory/2026-05-07.md:72:75",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:76:79": {
+      "key": "memory:memory/2026-05-07.md:76:79",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:80:83": {
+      "key": "memory:memory/2026-05-07.md:80:83",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-07.md:86:88": {
+      "key": "memory:memory/2026-05-07.md:86:88",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:112:112": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:112:112",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:113:113": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:113:113",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:114:114": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:114:114",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:115:115": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:115:115",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:118:118": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:118:118",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:122:122": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:122:122",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:126:126": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:126:126",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:128:128": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:128:128",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:133:133": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:133:133",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:135:135": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:135:135",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:140:140": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:140:140",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:144:144": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:144:144",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-07.txt:148:148": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-07.txt:148:148",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-04.md:63:66": {
+      "key": "memory:memory/2026-05-04.md:63:66",
+      "lightHits": 0,
+      "remHits": 2,
+      "lastRemAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/2026-05-05.md:10:15": {
+      "key": "memory:memory/2026-05-05.md:10:15",
+      "lightHits": 0,
+      "remHits": 2,
+      "lastRemAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/2026-05-05.md:1:11": {
+      "key": "memory:memory/2026-05-05.md:1:11",
+      "lightHits": 0,
+      "remHits": 1,
+      "lastRemAt": "2026-05-09T03:03:02.365Z"
+    },
+    "memory:memory/2026-05-10.md:3:4": {
+      "key": "memory:memory/2026-05-10.md:3:4",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:29:29": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:29:29",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:30:30": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:30:30",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:31:31": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:31:31",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:32:32": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:32:32",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:57:57": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:57:57",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:58:58": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:58:58",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:61:61": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:61:61",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:67:67": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:67:67",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:77:77": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:77:77",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:78:78": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:78:78",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:79:79": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:79:79",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:80:80": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:80:80",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:81:81": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:81:81",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:82:82": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:82:82",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:87:87": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:87:87",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-09.txt:107:107": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-09.txt:107:107",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:10:23.391Z"
+    },
+    "memory:memory/2026-05-08.md:121:125": {
+      "key": "memory:memory/2026-05-08.md:121:125",
+      "lightHits": 0,
+      "remHits": 5,
+      "lastRemAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:315:315": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:315:315",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:316:316": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:316:316",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:317:317": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:317:317",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:318:318": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:318:318",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:325:325": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:325:325",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:330:330": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:330:330",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:331:331": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:331:331",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:339:339": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:339:339",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:343:343": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:343:343",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:345:345": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:345:345",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:347:347": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:347:347",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:351:351": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:351:351",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:359:359": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:359:359",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:365:365": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:365:365",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:366:366": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:366:366",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:367:367": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:367:367",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:368:368": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:368:368",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:369:369": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:369:369",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:373:373": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:373:373",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:374:374": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:374:374",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:386:386": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:386:386",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:388:388": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:388:388",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:392:392": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:392:392",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:396:396": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:396:396",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:408:408": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:408:408",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:410:410": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:410:410",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-08.txt:411:411": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-08.txt:411:411",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/2026-05-04.md:94:95": {
+      "key": "memory:memory/2026-05-04.md:94:95",
+      "lightHits": 0,
+      "remHits": 1,
+      "lastRemAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/2026-05-04.md:50:56": {
+      "key": "memory:memory/2026-05-04.md:50:56",
+      "lightHits": 0,
+      "remHits": 1,
+      "lastRemAt": "2026-05-10T03:16:14.399Z"
+    },
+    "memory:memory/2026-05-08.md:124:129": {
+      "key": "memory:memory/2026-05-08.md:124:129",
+      "lightHits": 0,
+      "remHits": 5,
+      "lastRemAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/2026-05-06.md:55:63": {
+      "key": "memory:memory/2026-05-06.md:55:63",
+      "lightHits": 0,
+      "remHits": 3,
+      "lastRemAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:3:6": {
+      "key": "memory:memory/2026-05-11.md:3:6",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:7:7": {
+      "key": "memory:memory/2026-05-11.md:7:7",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:11:14": {
+      "key": "memory:memory/2026-05-11.md:11:14",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:15:18": {
+      "key": "memory:memory/2026-05-11.md:15:18",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:19:22": {
+      "key": "memory:memory/2026-05-11.md:19:22",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:23:26": {
+      "key": "memory:memory/2026-05-11.md:23:26",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:27:30": {
+      "key": "memory:memory/2026-05-11.md:27:30",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:33:36": {
+      "key": "memory:memory/2026-05-11.md:33:36",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:37:39": {
+      "key": "memory:memory/2026-05-11.md:37:39",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:42:45": {
+      "key": "memory:memory/2026-05-11.md:42:45",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:46:49": {
+      "key": "memory:memory/2026-05-11.md:46:49",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:52:55": {
+      "key": "memory:memory/2026-05-11.md:52:55",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-11.md:58:58": {
+      "key": "memory:memory/2026-05-11.md:58:58",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:105:105": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:105:105",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:106:106": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:106:106",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:107:107": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:107:107",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:108:108": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:108:108",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:113:113": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:113:113",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:114:114": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:114:114",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:148:148": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:148:148",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:149:149": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:149:149",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:150:150": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:150:150",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-12T03:02:34.086Z"
+    },
+    "memory:memory/2026-05-13.md:5:8": {
+      "key": "memory:memory/2026-05-13.md:5:8",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/2026-05-13.md:9:12": {
+      "key": "memory:memory/2026-05-13.md:9:12",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/2026-05-13.md:13:14": {
+      "key": "memory:memory/2026-05-13.md:13:14",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/2026-05-12.md:4:5": {
+      "key": "memory:memory/2026-05-12.md:4:5",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/2026-05-12.md:8:9": {
+      "key": "memory:memory/2026-05-12.md:8:9",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/2026-05-12.md:12:15": {
+      "key": "memory:memory/2026-05-12.md:12:15",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/2026-05-12.md:16:19": {
+      "key": "memory:memory/2026-05-12.md:16:19",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/2026-05-12.md:20:22": {
+      "key": "memory:memory/2026-05-12.md:20:22",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:488:488": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:488:488",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:489:489": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:489:489",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:490:490": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:490:490",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:491:491": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:491:491",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:492:492": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:492:492",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:493:493": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:493:493",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:495:495": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:495:495",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:496:496": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:496:496",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:522:522": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:522:522",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:524:524": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:524:524",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:525:525": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:525:525",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:526:526": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:526:526",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:527:527": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:527:527",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:529:529": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:529:529",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:531:531": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:531:531",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:533:533": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:533:533",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:551:551": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:551:551",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:553:553": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:553:553",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:554:554": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:554:554",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:555:555": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:555:555",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:557:557": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:557:557",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:572:572": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:572:572",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:06:38.576Z"
+    },
+    "memory:memory/2026-05-08.md:102:108": {
+      "key": "memory:memory/2026-05-08.md:102:108",
+      "lightHits": 0,
+      "remHits": 2,
+      "lastRemAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:740:740": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:740:740",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:741:741": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:741:741",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:742:742": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:742:742",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:743:743": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:743:743",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:744:744": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:744:744",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:745:745": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:745:745",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:746:746": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:746:746",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:747:747": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:747:747",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:749:749": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:749:749",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:750:750": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:750:750",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:751:751": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:751:751",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:752:752": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:752:752",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:754:754": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:754:754",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:756:756": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:756:756",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:757:757": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:757:757",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:764:764": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:764:764",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:765:765": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:765:765",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:766:766": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:766:766",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:768:768": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:768:768",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:769:769": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:769:769",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:779:779": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:779:779",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:801:801": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:801:801",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:811:811": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:811:811",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:812:812": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:812:812",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-11.txt:813:813": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-11.txt:813:813",
+      "lightHits": 1,
+      "remHits": 0,
+      "lastLightAt": "2026-05-13T03:09:19.370Z"
+    }
+  }
+}

@@ -1,0 +1,3 @@
+Date,Day,Timezone,Start,End,Lunch Hours,Gross Hours,Net Worked Hours,Regular Hours,Overtime Hours,Rate,OT Rate,Regular Gross,OT Gross,Total Gross,Source,Status,Notes
+2026-05-04,Monday,America/Denver,6:30,18:30,1,12,11,8,3,31.03,46.55,248.24,139.65,387.89,User confirmed via Telegram,confirmed,"Confirmed by Adriel: worked 6:30 AM–6:30 PM Mountain with 1 hour lunch; 11 net hours, 3 OT hours."
+2026-05-05,Tuesday,America/Denver,5:30,15:30,1,10,9,8,1,31.03,46.55,248.24,46.55,294.79,User confirmed via Telegram,confirmed,"Confirmed by Adriel: worked 5:30 AM–3:30 PM Mountain with 1 hour lunch; 9 net hours, 1 OT hour."

@@ -1,0 +1,105 @@
+{
+  "folder": {
+    "id": "1HjykCJc_pCXWsgJZghX25WyYX9bFv90J",
+    "name": "Ubi shared docs \u2014 2026-05-06",
+    "url": "https://drive.google.com/drive/folders/1HjykCJc_pCXWsgJZghX25WyYX9bFv90J"
+  },
+  "uploaded": [
+    {
+      "title": "Trello + Calendar Workflow",
+      "localSource": "/home/node/.openclaw/workspace/trello_calendar_workflow.md",
+      "driveFileId": "14Eu4ul9WEYPFMO__Dfv1VjCxZ4xXNTaAJ4K4ek9QopU",
+      "url": "https://docs.google.com/document/d/14Eu4ul9WEYPFMO__Dfv1VjCxZ4xXNTaAJ4K4ek9QopU/edit?usp=drivesdk"
+    },
+    {
+      "title": "Plex / Plexe Orchestrator Investigation",
+      "localSource": "/home/node/.openclaw/workspace/plex_orchestrator_investigation.md",
+      "driveFileId": "1tJ85YKTcmM3BbRK3noSUM1A5QNFgbhj8vM66jmxxfFM",
+      "url": "https://docs.google.com/document/d/1tJ85YKTcmM3BbRK3noSUM1A5QNFgbhj8vM66jmxxfFM/edit?usp=drivesdk"
+    },
+    {
+      "title": "Plex Media Manager Investigation",
+      "localSource": "/home/node/.openclaw/workspace/plex_media_manager_investigation.md",
+      "driveFileId": "1_jSMoCF_wn3BwXNv8y1zecRbv2C3axdHu9d0n9o5c4U",
+      "url": "https://docs.google.com/document/d/1_jSMoCF_wn3BwXNv8y1zecRbv2C3axdHu9d0n9o5c4U/edit?usp=drivesdk"
+    },
+    {
+      "title": "Plex Media Stack Windows Agent Plan",
+      "localSource": "/home/node/.openclaw/workspace/plex_media_stack_windows_agent_plan.md",
+      "driveFileId": "10QKnZTcfZjF0nVEtbBkLifrSjnt5iGNG7XkvC_KcYWo",
+      "url": "https://docs.google.com/document/d/10QKnZTcfZjF0nVEtbBkLifrSjnt5iGNG7XkvC_KcYWo/edit?usp=drivesdk"
+    },
+    {
+      "title": "Restart Authorization Audit 2026-05-06",
+      "localSource": "/home/node/.openclaw/workspace/restart_authorization_audit_2026-05-06.md",
+      "driveFileId": "1tBV93n_pgO0pBXLg9kFbRNQe62j-llWWOplSTcKeMBM",
+      "url": "https://docs.google.com/document/d/1tBV93n_pgO0pBXLg9kFbRNQe62j-llWWOplSTcKeMBM/edit?usp=drivesdk"
+    },
+    {
+      "title": "May 6 Calendar Conflict Fix",
+      "localSource": "/home/node/.openclaw/workspace/may6_calendar_conflict_fix_2026-05-06.md",
+      "driveFileId": "1-gudQDgLb3LoFvBb6WIt6wwoVqM0RKm0cgJwXkI20BU",
+      "url": "https://docs.google.com/document/d/1-gudQDgLb3LoFvBb6WIt6wwoVqM0RKm0cgJwXkI20BU/edit?usp=drivesdk"
+    },
+    {
+      "title": "Morning TODO Status",
+      "localSource": "/home/node/.openclaw/workspace/morning_todo_status.md",
+      "driveFileId": "1CYEQLViMySHE76hGkpVM-_x6zaUc7GleN7B73R1wgN4",
+      "url": "https://docs.google.com/document/d/1CYEQLViMySHE76hGkpVM-_x6zaUc7GleN7B73R1wgN4/edit?usp=drivesdk"
+    },
+    {
+      "title": "Agents",
+      "localSource": "/home/node/.openclaw/workspace/AGENTS.md",
+      "driveFileId": "1cvvmI9v1ccBSM72dBX66qQpr4AD_8VKTBpcaiWv64k4",
+      "url": "https://docs.google.com/document/d/1cvvmI9v1ccBSM72dBX66qQpr4AD_8VKTBpcaiWv64k4/edit?usp=drivesdk"
+    },
+    {
+      "title": "Memory",
+      "localSource": "/home/node/.openclaw/workspace/MEMORY.md",
+      "driveFileId": "1OFj7yWcGC-TkJ-hn5LONJqWUd3iiApo2exE-IOf3uAk",
+      "url": "https://docs.google.com/document/d/1OFj7yWcGC-TkJ-hn5LONJqWUd3iiApo2exE-IOf3uAk/edit?usp=drivesdk"
+    },
+    {
+      "title": "Hours Worked Summary",
+      "localSource": "/home/node/.openclaw/workspace/hours_worked_summary.md",
+      "driveFileId": "1dpBOALSqp999OnQ3jku_2DkiYxpnY91Ls3uPmEo7O84",
+      "url": "https://docs.google.com/document/d/1dpBOALSqp999OnQ3jku_2DkiYxpnY91Ls3uPmEo7O84/edit?usp=drivesdk"
+    },
+    {
+      "title": "Openclaw Cron Jobs Living Summary",
+      "localSource": "/home/node/.openclaw/workspace/openclaw_cron_jobs_living_summary.md",
+      "driveFileId": "1FaJ9795z_lXnyyUEGWT_Gbq3iMz4G1fI58o4ILpSemw",
+      "url": "https://docs.google.com/document/d/1FaJ9795z_lXnyyUEGWT_Gbq3iMz4G1fI58o4ILpSemw/edit?usp=drivesdk"
+    },
+    {
+      "title": "Reveal Technology Qa Engineer Application Draft",
+      "localSource": "/home/node/.openclaw/workspace/reveal_technology_qa_engineer_application_draft.md",
+      "driveFileId": "1VtAD9_P6Gqi7OskUMz6_ZqSf7FZ7dgdgHzVxkcZjMwM",
+      "url": "https://docs.google.com/document/d/1VtAD9_P6Gqi7OskUMz6_ZqSf7FZ7dgdgHzVxkcZjMwM/edit?usp=drivesdk"
+    },
+    {
+      "title": "Toilet Repair Quick Checklist",
+      "localSource": "/home/node/.openclaw/workspace/toilet_repair_quick_checklist.md",
+      "driveFileId": "1WkaLe_VnOw7IzpqZaWPlgSB4judRtPOKm5f96hBhmzY",
+      "url": "https://docs.google.com/document/d/1WkaLe_VnOw7IzpqZaWPlgSB4judRtPOKm5f96hBhmzY/edit?usp=drivesdk"
+    },
+    {
+      "title": "Versapay Qa Engineer Application Draft",
+      "localSource": "/home/node/.openclaw/workspace/versapay_qa_engineer_application_draft.md",
+      "driveFileId": "14TOedBuMooVAJedEzAUH3JdqxTcnzM_jaiheyQDmVyE",
+      "url": "https://docs.google.com/document/d/14TOedBuMooVAJedEzAUH3JdqxTcnzM_jaiheyQDmVyE/edit?usp=drivesdk"
+    },
+    {
+      "title": "Trello Drive Document Audit 2026-05-06",
+      "localSource": "/home/node/.openclaw/workspace/trello_drive_doc_audit_2026-05-06.md",
+      "driveFileId": "1wUmgvQ8zMpTb4DW2_0P1_zhpwocbWYHD--j71VnsxeE",
+      "url": "https://docs.google.com/document/d/1wUmgvQ8zMpTb4DW2_0P1_zhpwocbWYHD--j71VnsxeE/edit?usp=drivesdk"
+    },
+    {
+      "title": "Calendar Priority Audit 2026-05-06",
+      "localSource": "/home/node/.openclaw/workspace/calendar_priority_audit_2026-05-06.md",
+      "driveFileId": "1jV-SMITAleaVzEIZj6zLl6ip1N9_H1Hgm69lyq7b93Y",
+      "url": "https://docs.google.com/document/d/1jV-SMITAleaVzEIZj6zLl6ip1N9_H1Hgm69lyq7b93Y/edit?usp=drivesdk"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "lane": "scheduling_cheryl_review",
+  "owner": "Cheryl/Ubi",
+  "reviewWindowDays": 3,
+  "dailyReviewTime": "20:00 America/Denver",
+  "constraints": {
+    "workHours": "07:00-16:00",
+    "noWakeupsBefore": "07:00",
+    "sciaticaRoutineMinimumMinutes": 35,
+    "sciaticaCalendarBlockMinutes": 40,
+    "lunchUsuallyAround": "12:00",
+    "considerLoraFamilyEvents": true
+  },
+  "states": ["calendar_read", "risk_scan", "suggest_changes", "waiting_for_adriel", "changes_applied"]
+}

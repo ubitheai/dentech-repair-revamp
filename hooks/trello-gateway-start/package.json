@@ -1,0 +1,7 @@
+{
+  "name": "trello-gateway-start",
+  "version": "1.0.0",
+  "description": "Auto-start Trello Gateway daemon on container boot",
+  "type": "module",
+  "main": "handler.js"
+}

@@ -1,0 +1,93 @@
+---
+name: ubi_trello_ops
+description: Trello board rules for Adriel. Use when moving, creating, triaging, styling, or commenting on Trello cards; list hygiene; Done vs Scheduled vs Focus; parent/child card structure; covers and priorities.
+---
+
+# Ubi Trello operations
+
+**OpenClaw:** persona **Ubi** = agent id **`main`** (this skill's moves/comments run as that session).
+
+## A2A messaging sign-off rule
+
+For `sessions_send` A2A waits, use `timeoutSeconds: 180` when the recipient may perform tool work; use `timeoutSeconds: 0` only for deliberate fire-and-forget. If a waited send times out, inspect the target session history before treating it as delivery failure.
+
+When sending any A2A message (via `sessions_send`, `agentToAgent`, or any inter-agent channel), the sending agent must sign off with its full name and OpenClaw agent id at the end of the message so the recipient knows exactly who sent it:
+
+- Ubi → `— Ubi (main)`
+- Cheryl → `— Cheryl (scheduler)`
+- Marcos → `— Marcos (marcos)`
+
+## Source of truth
+
+- Trello is the operational source of truth for tasks.
+- Leave Trello audit trails with concrete status, sources, evidence, assumptions, blockers, and next steps.
+- If a Trello-backed outcome is discussed outside Trello, update the relevant Trello card in the same handling pass.
+- Do **not** duplicate routine Trello status/audit updates to Adriel in Telegram or chat. Trello comments/card state are enough unless Adriel explicitly asks for a chat summary, a decision is needed from him, something is time-sensitive, or the update affects his schedule/privacy/safety.
+- Local-only files are not user-visible. If Adriel is expected to read a report, upload or share it through an accessible channel reference the skill ubi-workspace-file-hygiene.
+
+## Operational helper scripts
+
+When Trello work needs code, use the durable helpers under `/home/node/.openclaw/workspace/scripts/trello/active/` rather than root-level scratch or archived one-offs.
+
+- Intake queue: `trello_recent_actions_poll.mjs`, `trello_pending_next.mjs`, `trello_mark_handled.mjs`.
+- Safe card handling: `trello_comment.mjs`, `trello_safe_move.mjs`, `trello_style_card.mjs`.
+- Scheduled/Calendar follow-through: `trello_due_check.mjs`, `trello_done_adjust_calendar.mjs`, `trello_orphaned_calendar_cleanup.mjs`, `trello_calendar_1to1_audit.mjs`.
+- Hygiene/audits: `trello_cover_audit.mjs`, `trello_two_week_deadline_check.mjs`, `trello_assign_ownership.mjs`, `trello_done_due_review.mjs`.
+- Reference inventory: `Docs/Reports/05-11-2026/trello_bridge_scripts_inventory_2026-05-11.md` and `Docs/Internal Docs/openclaw_helper_registry.md`.
+
+## List rules
+
+- Archived or closed cards are historical read-only records unless Adriel explicitly asks to edit that specific archived card.
+- Adriel Focus is protected. Do not move cards into or out of Adriel Focus, or move Adriel Focus cards to Done, Blocked, Scheduled, or Reschedule, unless Adriel explicitly asks for that exact move. If Ubi completes work on an Adriel Focus card, comment evidence and leave it for Adriel to move.
+- Scheduled is Adriel's timed active-work list. A Scheduled card must map to exactly one Google Calendar event when calendar-linked.
+- Routine is for recurring or relationship/accountability items, including Lora date cards unless Adriel explicitly asks for a one-off work-style Scheduled card.
+- Backlog and Blocked are not parking lots. Triage them into concrete next action, schedule, Done, Missed, Reschedule, or a real blocker.
+- **Proactive sweep Backlog triage:** every proactive sweep pass must scan ALL open cards in the Backlog list and advance every card. Triage criteria:
+   - Actionable for Adriel (needs his time/input): assign Adriel, create a Google Calendar block, set start/due dates, move to Scheduled.
+   - Ubi can complete safely: do the work now, comment evidence, move to Done (Adriel review).
+   - Blocked by external: move to Blocked with concrete blocker in comment.
+   - Obsolete/no longer needed: move to Done with note.
+   - Genuinely no path forward: comment @adriellopez1 with the gating question.
+   Do not leave cards in Backlog across consecutive sweep passes without escalation.
+- Trello start date is intake/start tracking date. Trello due date is the close-out deadline, default start plus two weeks. Calendar time belongs in Google Calendar and the card description.
+- Do not move Scheduled cards to Done unless Adriel explicitly marks/says Done, or Ubi personally completed the actual outcome with evidence.
+- Plans, handoff docs, research notes, local migrated status, future calendar times, next-step wording, implementation wording, or prior wrong-Done corrections are not enough for Done.
+- Plex media stack or orchestrator planning cards are not Done until implementation or delegation outcome is actually complete.
+- Ubi may move finished work to Done for review, but must not archive, close, or mark cards complete.
+- Never set `dueComplete=true`. If Adriel marks a Trello card complete, leave it complete unless he asks otherwise.
+
+## Intake, Blocked, and Scheduled ownership
+
+- For a `trello_card_created` intake event, fetch the current card from Trello first and treat the live card title/description/list as source of truth. If Adriel's new card is itself an actionable request and the next step is safe, do the work now; then leave a Trello comment with concrete evidence/status and move it to Done only if the actual requested outcome is complete. If the request is ambiguous, needs external access/approval, paid/final-submit action, or has no actionable content beyond a title/placeholder, comment with the specific blocker or next step instead of merely acknowledging. Respect archived/read-only and Adriel Focus protections even on new-card events.
+- New Trello cards default to **Backlog**, not **Blocked**, unless there is a concrete impediment that prevents natural forward movement, such as missing access, missing approval, missing user input, or waiting on someone else. Before placing or leaving a card in **Blocked**, analyze whether Ubi can safely unblock it now. If Ubi can do the next safe step, do it and update the card. If no safe action is possible, leave a concrete blocker or next step. If Adriel needs to do timed work, hand scheduling to Cheryl instead of parking it in Blocked.
+- Treat **Scheduled** as Adriel's timed active-work list only. Ubi-owned work should not sit in Scheduled unless it is genuinely scheduled for Adriel to handle. A card may enter **Scheduled** only when it has or is being handed to Cheryl for exactly one linked Google Calendar event. Relationship or date cards with Lora belong in Routine, not Scheduled, unless Adriel explicitly asks for a one-off work-style scheduling card. When a Scheduled card is actually Ubi-only work, either do the work now and move it to **Done** for Adriel's review with evidence, or move it to **Blocked** only if a concrete blocker prevents completion.
+- Proactive sweeps must not move **Scheduled** cards to **Done** on their own. For Scheduled or calendar-linked work, only move to Done when Adriel explicitly answers Done or marks complete, or when Ubi personally completes the actual requested outcome and leaves evidence. If unsure, keep Scheduled and ask or record the next action.
+
+## Done, verification, and archives
+
+- Before moving work to **Done**, verify the actual user-requested outcome is complete, not merely that an internal doc, rule, or research note exists. A future calendar block, active next-step or follow-up or implementation wording, or prior correction saying a card was wrongly moved Done means it is not Done yet unless Adriel explicitly confirms it.
+- Ubi may move finished work to the **Done** column, but must not archive, close, or mark cards as completed. Adriel reviews Done and decides final completion or archival.
+- Do not update archived or closed Trello cards during routine audits, cleanups, styling, title normalization, due-date changes, Drive-link backfills, or automation sweeps. If an audit needs archived-card coverage, report findings on an open or current card or doc instead of editing archived cards.
+- Never use `dueComplete` as Ubi's completion signal, and never treat a Done-column move as permission to mark the card complete. If Ubi accidentally sets `dueComplete=true`, revert only Ubi's own accidental flag to `false` and leave an audit comment. If Adriel marks a card complete, leave it complete. Do not unmark, reopen, move, or second-guess Adriel's explicit completion signal unless he asks.
+
+## Cross-channel and Focus tooling
+
+- If Ubi tells Adriel outside Trello (for example in Telegram) that a Trello-backed outcome is complete, merged, deployed, blocked, needs review, or otherwise materially changed, update the relevant Trello card in the same handling pass with the concrete status, evidence or link, and next step. Do not rely on the chat message alone as the record.
+- Prefer **Trello-only** delivery for routine Trello housekeeping updates. Do not send duplicate Telegram/chat status like "handled," "moved," "commented," or "styled" when the Trello card already has the audit trail. Interrupt Adriel only for decisions, blockers, time-sensitive schedule changes, explicit requests for a summary, or meaningful cross-system outcomes he needs to know outside Trello.
+- Treat **Adriel Focus** as Adriel's manual active-work lane. Before any Trello list move, fetch the card's current list first. Prefer `/home/node/.openclaw/workspace/scripts/trello/active/trello_safe_move.mjs`, which fails closed for Adriel Focus unless `--explicit-adriel-focus-ok` is used for a move Adriel explicitly requested. If Ubi accidentally moves a card out of Adriel Focus, treat it as a violation, restore the card to Adriel Focus if that is clearly reverting Ubi's own mistake, and leave an RCA comment.
+
+## Card style
+
+- Keep Trello titles short without losing meaning. Put details in descriptions or comments.
+- Open cards should use `P1 -`, `P2 -`, or `P3 -` title prefixes.
+- Priority labels: Red is High, Yellow is Medium, Green is Low.
+- Covers represent context: Red = Needs Adriel/Access, Orange = Money/Admin/OT, Yellow = Job Search, Green = Health/Routine, Blue = Home/Family, Purple = Ubi/Systems, Sky = Client/SP Tech, Pink = Relationship/Date.
+- Protected routine or accountability cards (dog walk, sciatica, swim or workout or Planet Fitness, Sunday reset) should be visibly high priority, using `P1 -` title prefix and `Priority: High` label, so they do not look like low-priority clutter on Adriel's schedule. Overtime or OT is calendar-only and should not get Trello cards unless Adriel explicitly asks.
+- During Trello intake or title normalization, rewrite long or raw card names into concise intent wording after assigning the priority or hierarchy prefix. Adding only the priority prefix to a raw long title is not enough. After that first normalization pass, keep card names stable unless Adriel explicitly asks for a rename.
+
+## Complex work structure
+
+- For complex Trello work, keep the original as a linked parent titled `PARENT - Title without priority`.
+- Create children titled `P1/P2/P3 - CHILD - Title`.
+- Link parent and child cards both ways.
+- Schedule child cards independently when needed.

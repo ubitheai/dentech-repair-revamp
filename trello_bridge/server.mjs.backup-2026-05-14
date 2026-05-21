@@ -1,0 +1,314 @@
+#!/usr/bin/env node
+import http from 'node:http';
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = '/home/node/.openclaw/workspace';
+const BRIDGE = path.join(ROOT, 'trello_bridge');
+const STATE = path.join(BRIDGE, 'state');
+fs.mkdirSync(STATE, { recursive: true });
+
+function loadEnv(file) {
+  if (!fs.existsSync(file)) return;
+  for (const line of fs.readFileSync(file, 'utf8').split(/\r?\n/)) {
+    const m = line.match(/^([A-Z0-9_]+)=(.*)$/);
+    if (m && !process.env[m[1]]) process.env[m[1]] = m[2];
+  }
+}
+loadEnv(path.join(BRIDGE, '.env'));
+
+const PORT = Number(process.env.PORT || 18790);
+const TOKEN = process.env.TRELLO_BRIDGE_TOKEN;
+const APP_SECRET = process.env.TRELLO_APP_SECRET || '';
+const CALLBACK_URL = process.env.TRELLO_CALLBACK_URL || '';
+const TRELLO_API_KEY = process.env.TRELLO_API_KEY || '';
+const TRELLO_API_TOKEN = process.env.TRELLO_API_TOKEN || '';
+const TRELLO_BOARD_ID = process.env.TRELLO_BOARD_ID || '69f96aafc342ad1c89f48e0c';
+if (!TOKEN) throw new Error('TRELLO_BRIDGE_TOKEN missing');
+
+const OPENCLAW_CONFIG = process.env.OPENCLAW_CONFIG || '/home/node/.openclaw/openclaw.json';
+const OPENCLAW_HOOK_URL = process.env.OPENCLAW_HOOK_URL || 'http://127.0.0.1:18789/hooks/agent';
+const pendingFile = path.join(STATE, 'actionable_pending.jsonl');
+const queuedIdsFile = path.join(STATE, 'actionable_queued_ids.json');
+const wakeIdsFile = path.join(STATE, 'actionable_wake_ids.json');
+const pollCursorFile = path.join(STATE, 'bridge_poll_cursor.json');
+
+const listToColumn = new Map([
+  ['backlog', 'backlog'],
+  ['scheduled', 'scheduled'],
+  ['due today', 'due_today'],
+  ['waiting for adriel', 'blocked'],
+  ['blocked', 'blocked'],
+  ['done', 'done'],
+  ['skipped / reschedule', 'skipped'],
+  ['skipped', 'skipped'],
+  ['reschedule', 'skipped'],
+]);
+
+function safeJsonParse(s) { try { return JSON.parse(s); } catch { return null; } }
+function readJson(file, fallback) { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } }
+function writeJson(file, data) { fs.writeFileSync(file, JSON.stringify(data, null, 2)); }
+function redactSecrets(value) {
+  if (!value || typeof value !== 'object') {
+    if (typeof value === 'string' && TOKEN) return value.split(TOKEN).join('[redacted]');
+    return value;
+  }
+  if (Array.isArray(value)) return value.map(redactSecrets);
+  const out = {};
+  for (const [k, v] of Object.entries(value)) out[k] = redactSecrets(v);
+  return out;
+}
+function appendJsonl(name, obj) { fs.appendFileSync(path.join(STATE, name), JSON.stringify(redactSecrets(obj)) + '\n'); }
+function appendJsonlPath(file, obj) { fs.appendFileSync(file, JSON.stringify(redactSecrets(obj)) + '\n'); }
+function send(res, code, body='') { res.writeHead(code, { 'content-type': 'text/plain; charset=utf-8' }); res.end(body); }
+function isUbiMember(action) {
+  return action?.memberCreator?.username === 'ubitheai1';
+}
+function isAdrielMember(action) {
+  return action?.memberCreator?.username === 'adriellopez1';
+}
+function isMoveToReschedule(action) {
+  const data = action?.data || {};
+  return action?.type === 'updateCard'
+    && data.old?.idList
+    && data.listBefore?.name
+    && data.listAfter?.name
+    && data.listBefore.name !== data.listAfter.name
+    && /\breschedule\b/i.test(data.listAfter.name);
+}
+function actionableFromAction(action, source = 'trello-webhook') {
+  const type = action.type;
+  const data = action.data || {};
+  const card = data.card || {};
+  const creator = action.memberCreator || {};
+  // Most Ubi-authored Trello actions are ignored to avoid self-trigger loops.
+  // Reschedule is different: moving a card there is a workflow-state transition
+  // that must create an immediate visible follow-up instead of waiting for a
+  // later sweep. Allow only that Ubi-authored move through; Ubi comments and any
+  // other follow-up actions remain filtered, so the loop terminates after one
+  // wake per Trello action id.
+  if (isUbiMember(action) && !isMoveToReschedule(action)) return null;
+
+  // Skip waking when Adriel moves cards to Done or toggles dueComplete himself.
+  // He doesn't need Ubi to process his own completion/status transitions.
+  if (isAdrielMember(action)) {
+    if (type === 'updateCard' && Object.prototype.hasOwnProperty.call(data.old || {}, 'dueComplete')) return null;
+    if (type === 'updateCard' && data.old?.idList && data.listAfter?.name === 'Done') return null;
+  }
+
+  if (type === 'createCard') {
+    return {
+      kind: 'trello_card_created',
+      at: new Date().toISOString(),
+      actionId: action.id,
+      actor: creator.username || creator.fullName || 'unknown',
+      cardId: card.id,
+      cardName: card.name,
+      cardShortLink: card.shortLink,
+      listName: data.list?.name,
+      url: card.shortLink ? `https://trello.com/c/${card.shortLink}` : undefined,
+      text: data.text || '',
+    };
+  }
+
+  if (type === 'commentCard') {
+    const text = data.text || '';
+    return {
+      kind: /@ubitheai1\b/i.test(text) ? 'trello_ubi_mention' : 'trello_card_comment',
+      at: new Date().toISOString(),
+      actionId: action.id,
+      actor: creator.username || creator.fullName || 'unknown',
+      cardId: card.id,
+      cardName: card.name,
+      cardShortLink: card.shortLink,
+      listName: data.list?.name,
+      url: card.shortLink ? `https://trello.com/c/${card.shortLink}` : undefined,
+      text,
+    };
+  }
+
+  if (type === 'updateCard' && Object.prototype.hasOwnProperty.call(data.old || {}, 'dueComplete') && card.id) {
+    return {
+      kind: data.card?.dueComplete ? 'trello_card_marked_complete' : 'trello_card_marked_incomplete',
+      at: new Date().toISOString(),
+      actionId: action.id,
+      actor: creator.username || creator.fullName || 'unknown',
+      cardId: card.id,
+      cardName: card.name,
+      cardShortLink: card.shortLink,
+      listName: data.list?.name,
+      url: card.shortLink ? `https://trello.com/c/${card.shortLink}` : undefined,
+      text: data.card?.dueComplete ? 'Marked complete' : 'Marked incomplete',
+    };
+  }
+
+  if (type === 'updateCard' && data.old?.idList && data.listBefore?.name && data.listAfter?.name && data.listBefore?.name !== data.listAfter?.name) {
+    return {
+      kind: /\breschedule\b/i.test(data.listAfter?.name || '') ? 'trello_card_moved_to_reschedule' : (data.listAfter?.name === 'Backlog' ? 'trello_card_moved_to_backlog' : 'trello_card_moved'),
+      at: new Date().toISOString(),
+      actionId: action.id,
+      actor: creator.username || creator.fullName || 'unknown',
+      cardId: card.id,
+      cardName: card.name,
+      cardShortLink: card.shortLink,
+      listName: data.listAfter?.name,
+      fromListName: data.listBefore?.name,
+      url: card.shortLink ? `https://trello.com/c/${card.shortLink}` : undefined,
+      text: `Moved to ${data.listAfter?.name || 'unknown list'} from ${data.listBefore?.name || 'unknown list'}`,
+    };
+  }
+  return null;
+}
+function actionableFromTrelloAction(payload) {
+  return actionableFromAction(payload?.action || {}, 'trello-webhook');
+}
+function hookToken() {
+  if (process.env.OPENCLAW_HOOK_TOKEN) return process.env.OPENCLAW_HOOK_TOKEN;
+  const cfg = safeJsonParse(fs.readFileSync(OPENCLAW_CONFIG, 'utf8')) || {};
+  return cfg?.hooks?.token || '';
+}
+function queueActionable(actionable) {
+  if (!actionable?.actionId) return { queued: false, reason: 'missing-action-id' };
+  const queued = new Set(readJson(queuedIdsFile, []));
+  if (queued.has(actionable.actionId)) return { queued: false, reason: 'duplicate' };
+  appendJsonlPath(pendingFile, { ...actionable, queuedAt: new Date().toISOString(), status: 'pending', source: 'trello-webhook-bridge' });
+  queued.add(actionable.actionId);
+  writeJson(queuedIdsFile, [...queued].slice(-2000));
+  return { queued: true };
+}
+async function trelloApi(pathname, params = {}) {
+  if (!TRELLO_API_KEY || !TRELLO_API_TOKEN) throw new Error('missing Trello API credentials');
+  const url = new URL(`https://api.trello.com/1${pathname}`);
+  url.searchParams.set('key', TRELLO_API_KEY);
+  url.searchParams.set('token', TRELLO_API_TOKEN);
+  for (const [k, v] of Object.entries(params)) url.searchParams.set(k, v);
+  const res = await fetch(url);
+  const txt = await res.text();
+  if (!res.ok) throw new Error(`Trello API HTTP ${res.status}: ${txt.slice(0, 300)}`);
+  return txt ? JSON.parse(txt) : null;
+}
+async function pollTrelloFallback() {
+  const actions = await trelloApi(`/boards/${TRELLO_BOARD_ID}/actions`, { limit: '50', filter: 'commentCard,createCard,updateCard' });
+  const cursor = readJson(pollCursorFile, {});
+  let unseen = [];
+  if (cursor.latestSeenActionId) {
+    for (const action of actions) {
+      if (action.id === cursor.latestSeenActionId) break;
+      unseen.push(action);
+    }
+  } else {
+    const cutoff = Date.now() - 15 * 60 * 1000;
+    unseen = actions.filter(action => Date.parse(action.date || 0) >= cutoff);
+  }
+  for (const action of unseen.reverse()) {
+    const actionable = actionableFromAction(action, 'trello-poll-fallback');
+    if (!actionable) continue;
+    actionable.source = 'trello-poll-fallback';
+    appendJsonl('actionable.jsonl', actionable);
+    const queued = queueActionable(actionable);
+    const wake = await wakeOpenClaw(actionable).catch(err => ({ woke: false, reason: err?.message || String(err) }));
+    appendJsonl('wakes.jsonl', { at: new Date().toISOString(), actionId: actionable.actionId, queued, wake, source: 'trello-poll-fallback' });
+  }
+  if (actions[0]) writeJson(pollCursorFile, { latestSeenActionId: actions[0].id, latestSeenDate: actions[0].date, updatedAt: new Date().toISOString() });
+  return unseen.length;
+}
+async function wakeOpenClaw(actionable) {
+  if (!actionable?.actionId) return { woke: false, reason: 'missing-action-id' };
+  const wokeIds = new Set(readJson(wakeIdsFile, []));
+  if (wokeIds.has(actionable.actionId)) return { woke: false, reason: 'duplicate' };
+  const token = hookToken();
+  if (!token) return { woke: false, reason: 'missing-hook-token' };
+  const text = [
+    'Trello actionable event received. Handle this now using Trello as source of truth.',
+    '',
+    'REMINDER: If this Trello update came in via webhook, your response/update should be posted on Trello (card comment/move) unless Adriel specifically asked for Telegram/chat response. Review ubi_trello_ops skill rules for Trello response expectations.',
+    '',
+    'Rules:',
+    '- Do not merely acknowledge/queue; either handle safely or make a visible follow-up state.',
+    '- For calendar reschedules, move existing events rather than creating duplicates.',
+    '- If Adriel says Trello/Ubi-only, do not create calendar events.',
+    '- Prefer Trello-only delivery for routine Trello housekeeping updates.',
+    '',
+    'Event JSON:',
+    JSON.stringify(actionable, null, 2),
+  ].join('\n');
+  const res = await fetch(OPENCLAW_HOOK_URL, {
+    method: 'POST',
+    headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' },
+    // /hooks/wake expects `text`; /hooks/agent expects `message`. Include both so
+    // this bridge stays compatible if OPENCLAW_HOOK_URL is pointed at either
+    // endpoint or a mapped hook that validates one of the two shapes.
+    body: JSON.stringify({ text, message: text, mode: 'now', agentId: 'main' }),
+  });
+  const body = await res.text().catch(() => '');
+  if (!res.ok) return { woke: false, reason: `HTTP ${res.status}`, body: body.slice(0, 200) };
+  wokeIds.add(actionable.actionId);
+  writeJson(wakeIdsFile, [...wokeIds].slice(-2000));
+  return { woke: true };
+}
+function verifySignature(rawBody, req) {
+  if (!APP_SECRET) return { ok: true, skipped: true };
+  const header = req.headers['x-trello-webhook'];
+  if (!header) return { ok: false, reason: 'missing x-trello-webhook' };
+  const callback = CALLBACK_URL || `http://${req.headers.host}${req.url}`;
+  const digest = crypto.createHmac('sha1', APP_SECRET).update(rawBody + callback).digest('base64');
+  return { ok: crypto.timingSafeEqual(Buffer.from(digest), Buffer.from(String(header))), skipped: false };
+}
+function applyTrelloAction(payload) {
+  const action = payload?.action || {};
+  const type = action.type;
+  // Trello is the source of truth. We intentionally do not mirror events into
+  // the deleted local Kanban board anymore; this function only records that the
+  // event was accepted and logged.
+  return { changed: false, summary: 'Trello source-of-truth event logged.', type };
+}
+
+const server = http.createServer((req, res) => {
+  const url = new URL(req.url, `http://${req.headers.host}`);
+  if (url.pathname !== '/trello') return send(res, 404, 'not found');
+  if (url.searchParams.get('token') !== TOKEN) return send(res, 401, 'bad token');
+  // Trello validates callbackURL with HEAD and requires 200.
+  if (req.method === 'HEAD') return send(res, 200);
+  if (req.method === 'GET') return send(res, 200, 'trello bridge ok');
+  if (req.method !== 'POST') return send(res, 405, 'method not allowed');
+
+  let raw = '';
+  req.setEncoding('utf8');
+  req.on('data', chunk => { raw += chunk; if (raw.length > 1024 * 512) req.destroy(); });
+  req.on('end', () => {
+    const sig = verifySignature(raw, req);
+    if (!sig.ok) return send(res, 401, 'bad signature');
+    const payload = safeJsonParse(raw);
+    if (!payload) return send(res, 400, 'bad json');
+    const record = { at: new Date().toISOString(), headers: { 'x-trello-webhook': Boolean(req.headers['x-trello-webhook']) }, payload };
+    appendJsonl('events.jsonl', record);
+    const result = applyTrelloAction(payload);
+    appendJsonl('applied.jsonl', { at: new Date().toISOString(), result });
+    const actionable = actionableFromTrelloAction(payload);
+    if (actionable) {
+      appendJsonl('actionable.jsonl', actionable);
+      const queued = queueActionable(actionable);
+      wakeOpenClaw(actionable)
+        .then(wake => appendJsonl('wakes.jsonl', { at: new Date().toISOString(), actionId: actionable.actionId, queued, wake }))
+        .catch(err => appendJsonl('wakes.jsonl', { at: new Date().toISOString(), actionId: actionable.actionId, queued, wake: { woke: false, reason: err?.message || String(err) } }));
+    }
+    send(res, 200, 'ok');
+  });
+});
+
+server.listen(PORT, '0.0.0.0', () => {
+  console.log(`trello bridge listening on 0.0.0.0:${PORT}`);
+  console.log(`local callback path: /trello?token=[redacted]`);
+  if (TRELLO_API_KEY && TRELLO_API_TOKEN) {
+    pollTrelloFallback()
+      .then(count => console.log(`trello fallback poll complete unseen=${count}`))
+      .catch(err => appendJsonl('errors.jsonl', { at: new Date().toISOString(), source: 'trello-poll-fallback', error: err?.message || String(err) }));
+    setInterval(() => {
+      pollTrelloFallback()
+        .catch(err => appendJsonl('errors.jsonl', { at: new Date().toISOString(), source: 'trello-poll-fallback', error: err?.message || String(err) }));
+    }, 60_000).unref();
+  } else {
+    console.log('trello fallback poll disabled: missing Trello API credentials');
+  }
+});

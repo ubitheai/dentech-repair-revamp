@@ -1,0 +1,14 @@
+{
+  "title": "Adriel Hours Worked Tracker",
+  "sourceCsv": "/home/node/.openclaw/workspace/hours_worked.csv",
+  "spreadsheetId": "1Z4LMlSjknKIzYRQRkMqlEut7LTCWcg0rLlkmUH8eshM",
+  "url": "https://docs.google.com/spreadsheets/d/1Z4LMlSjknKIzYRQRkMqlEut7LTCWcg0rLlkmUH8eshM/edit?usp=drivesdk",
+  "createdAtUtc": "2026-05-06T23:10:00Z",
+  "method": "gog drive upload --convert-to sheet",
+  "verification": {
+    "method": "gog drive download --format csv",
+    "exportPath": "/home/node/.openclaw/workspace/hours_worked_sheet_export_verify.csv",
+    "rowsVerified": 2
+  },
+  "notes": "Direct Sheets API create still reports sheets.googleapis.com not enabled for Ubi OAuth project; migration completed through Drive native Sheet conversion."
+}

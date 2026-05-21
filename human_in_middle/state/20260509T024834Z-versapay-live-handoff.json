@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2026-05-09T03:18:59.223Z",
+  "status": "expired_waiting_for_adriel",
+  "card": "69f9ee6a6f93e7fd72e340ff",
+  "applyUrl": "https://jobs.lever.co/versapay/f3b8bfa3-55e9-4834-a9cc-c18449930d7b/apply",
+  "sessionId": "aac20153-9877-44e6-9525-bbb67ee7ce7a",
+  "sessionUrl": "https://www.browserbase.com/sessions/aac20153-9877-44e6-9525-bbb67ee7ce7a",
+  "debuggerUrl": "https://www.browserbase.com/devtools/inspector.html?wss=connect.browserbase.com/debug/aac20153-9877-44e6-9525-bbb67ee7ce7a/devtools/page/C7A3C06147F498E7C24CA035CBE6853F?debug=true",
+  "requiredMissing": [],
+  "pageUrl": "https://jobs.lever.co/versapay/f3b8bfa3-55e9-4834-a9cc-c18449930d7b/apply",
+  "pageTitle": "Versapay - QA Engineer",
+  "waitUntil": "2026-05-09T03:18:58.817Z",
+  "statePath": "/home/node/.openclaw/workspace/human_in_middle/state/20260509T024834Z-versapay-live-handoff.json",
+  "expiredAt": "2026-05-09T03:18:59.223Z",
+  "trelloCommentActionId": "69fea09a36ea8c580a2abc48"
+}
